@@ -223,8 +223,9 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Verify template source module has correct structure
     - Clean up test app directory after test
 
-- [ ] 11. Final checkpoint - End-to-end smoke test
+- [x] 11. Final checkpoint - End-to-end smoke test
   - Ensure all tests pass, ask the user if questions arise.
+  - Done outside Kiro: 81/81 tests, both apps built and opened in a browser with 0 console errors (2026-12-01).
 
 ## Notes
 

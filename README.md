@@ -98,8 +98,9 @@ Then implementation ran task by task from `tasks.md`:
   CLI headless (`--no-interactive`) with the cheapest model, `qwen3-coder-next` (0.05×
   credits): 2,855 lines across 10 files, first pass 54/75 tests green, after Kiro's own
   repair loop 70/75.
-- Tasks 5–11 and the two apps were implemented following the same `tasks.md`, with the spec
-  kept as the source of truth: when behaviour changed (case-insensitive `contains`, tags keep
+- Tasks 5–11, the two apps and the fixes after the repair loop were **not** written in Kiro.
+  They were written outside Kiro with another AI coding agent (GJC, running Claude), from the
+  same `tasks.md`, and reviewed by the author. The spec stayed the source of truth: when behaviour changed (case-insensitive `contains`, tags keep
   their original spelling so Korean tags survive, placeholders also filled in reasons) the
   **requirement was edited first**, then the code.
 
@@ -115,6 +116,10 @@ spec was silent — see "What broke" below.
   (API keys, tokens, absolute home paths). The repo is public; this is the guard.
 - `task-verify.json` — `PostTaskExecution`: full `npm test` after every spec task;
   `PreTaskExecution` agent prompt: "do not edit `grimoire/core/` from an app task".
+
+Measured from the Kiro CLI session logs (`~/.kiro/sessions`, `hookId` entries): during the
+Kiro runs `no-secrets` fired 67 times and `test-on-save` 62 times. The two `task-verify`
+hooks never appear in those logs, so I do not claim they ran.
 
 ### Property-based testing
 Properties from `design.md`, written with fast-check: normalize never throws and is
@@ -148,7 +153,20 @@ This was built on the **Kiro Free tier (50 credits/month)**, no paid plan.
 
 The cheap model was cheap per token but a long autonomous repair loop still used ~28
 credits. Lesson: on a small budget, spend credits on the spec (it paid for itself) and keep
-repair loops short. The remaining work followed `tasks.md` by hand.
+repair loops short. The remaining work was done outside Kiro (see the split below).
+
+### Who wrote what (counted from `git diff --numstat`, saved fixtures and generated data excluded)
+
+| Part | Kiro (CLI, Free tier) | Other AI agent (GJC / Claude) | Human (author) |
+|---|---|---|---|
+| Steering `.kiro/steering/` | — | 75 lines | chose the idea and constraints, reviewed |
+| Spec `.kiro/specs/grimoire-core/` | requirements, design, tasks: 1,975 lines | the one-paragraph intent and 5 properties fed to spec mode; 3 requirement edits; task checkboxes | reviewed |
+| Hooks, secret scan, package | — | 110 lines | chose what to guard, reviewed |
+| Core + unit/property tests (tasks 1–4) | 2,861 lines incl. repair loop (commits `0952a4d`, `15f1bb4`) | 41 lines added, 40 removed in fixes afterwards | reviewed |
+| Tasks 5–11, both apps, UI, build, scaffolder, docs, CI | — | ~1,240 lines up to `ae2fd69` (commits `d7aeac3`…`ae2fd69`) | product decisions, review, acceptance in the browser |
+
+Commit timestamps after `15f1bb4` are minutes apart because that work was done by the other
+agent, not typed by hand.
 
 ## Known limitations
 
@@ -157,9 +175,11 @@ repair loops short. The remaining work followed `tasks.md` by hand.
   "Summoned" means "worth opening", not "you qualify".
 - Region detection uses the title prefix or a provincial ministry name; a central-ministry
   program that is in fact regional is treated as nationwide.
-- Tasks 5–11 and both apps were written by hand from `tasks.md` after the free credits ran
-  low; the hooks fired on the Kiro task runs, and the hand-written part ran the same checks
-  through `npm test` and `npm run scan`.
+- Tasks 5–11 and both apps were written outside Kiro by another AI agent after the free
+  credits ran low. Kiro hooks fire only inside Kiro, so that part ran the same checks through
+  `npm test` and `npm run scan` instead.
+- The `stage` rule matches the stage word in the notice title (e.g. 예비창업); notices that
+  state the stage only inside the body are not boosted.
 - Deadlines are dates without times; "today" uses the reader's local date.
 
 ## Run it
