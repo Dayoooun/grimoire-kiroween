@@ -78,7 +78,7 @@ export function judge(opportunity, rules, profile = {}, today = new Date().toISO
           id: rule.id,
           effect: rule.effect,
           weight: rule.effect === 'boost' ? (rule.weight || 0) : 0,
-          reason: rule.reason
+          reason: substitutePlaceholders(rule.reason, safeProfile)
         });
         
         // Update score for boost rules

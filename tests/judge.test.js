@@ -553,3 +553,9 @@ test('judge: fired array includes exclude rules', () => {
   assert.strictEqual(result.fired[0].id, 'exclude-tech');
   assert.strictEqual(result.fired[0].effect, 'exclude');
 });
+
+test('judge: substitutes profile placeholders in fired reasons', () => {
+  const rules = [minimalRule({ id: 'r', when: { field: 'region', op: 'contains', value: '${profile.region}' }, effect: 'boost', weight: 1, reason: 'Local to ${profile.region}.' })];
+  const out = judge(minimalOpportunity({ region: '부산 (Busan)' }), rules, { region: '부산' }, '2026-12-01');
+  assert.strictEqual(out.fired[0].reason, 'Local to 부산.');
+});

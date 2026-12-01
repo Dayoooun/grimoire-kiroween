@@ -35,11 +35,11 @@
   weight: 2
   reason: 제목에 내 핵심 키워드(${profile.focus})가 있습니다. Title mentions your keyword.
 
-- id: startup-stage
-  when: { field: tags, op: contains, value: Startup }
+- id: stage-match
+  when: { field: title, op: contains, value: ${profile.stage} }
   effect: boost
   weight: 1
-  reason: 창업기업 대상 공고입니다. Aimed at startups.
+  reason: 내 단계(${profile.stage}) 대상 공고입니다. Aimed at your stage.
 
 - id: cash-support
   when: { field: tags, op: contains, value: Funding }

@@ -67,7 +67,7 @@ grimoire-core is the reusable skeleton template for building "opportunity radar"
 
 1. THE Rule_Engine SHALL accept an opportunity, rule list, profile object, and today's date as input
 2. THE Rule_Engine SHALL produce a verdict object with fields: verdict (string), score (integer), fired (array of objects)
-3. THE Rule_Engine SHALL substitute ${profile.field} placeholders in rule values with the corresponding profile field value
+3. THE Rule_Engine SHALL substitute ${profile.field} placeholders in rule values and in the reason text of fired rules with the corresponding profile field value
 4. WHEN any fired rule has effect "exclude", THE Rule_Engine SHALL set verdict to "excluded"
 5. WHEN no exclude rules fire and score is greater than or equal to profile.threshold, THE Rule_Engine SHALL set verdict to "recommend"
 6. WHEN no exclude rules fire and score is less than profile.threshold, THE Rule_Engine SHALL set verdict to "maybe"

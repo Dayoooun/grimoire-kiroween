@@ -127,7 +127,6 @@ export async function mount(config) {
       (!state.tag || (o.tags ?? []).includes(state.tag)) &&
       (!state.query || `${o.title} ${o.org} ${o.summary}`.toLowerCase().includes(state.query)));
     const buckets = createBoard(visible, today);
-    for (const k of Object.keys(buckets)) buckets[k].sort((a, b) => VERDICTS.indexOf(a.verdict) - VERDICTS.indexOf(b.verdict) || 0);
 
     board.innerHTML = visible.length ? BUCKETS.filter(([k]) => buckets[k].length).map(([k, label]) => `
       <details class="bucket b-${k}" ${k === 'overdue' ? '' : 'open'}>
@@ -144,8 +143,15 @@ export async function mount(config) {
       <h3>${esc(o.title)}</h3>
       <p class="org">${esc(o.org)}${o.region ? ` · ${esc(o.region)}` : ''}</p>
       ${o.prize || o.amountText ? `<p class="prize">${esc(o.prize ?? o.amountText)}</p>` : ''}
-      <p class="why">${o.fired.length ? esc(o.fired[0].reason) + (o.fired.length > 1 ? ` <span class="more">+${o.fired.length - 1}</span>` : '') : 'No rule matched'}</p>
+      <p class="why">${o.fired.length ? esc(headline(o).reason) + (o.fired.length > 1 ? ` <span class="more">+${o.fired.length - 1}</span>` : '') : 'No rule matched'}</p>
     </li>`;
+  }
+
+  /** The one reason worth a card: the exclusion, else the heaviest boost, else the first flag. */
+  function headline(o) {
+    return o.fired.find((f) => f.effect === 'exclude')
+      ?? [...o.fired].filter((f) => f.effect === 'boost').sort((a, b) => b.weight - a.weight)[0]
+      ?? o.fired[0];
   }
 
   function openDrawer(id) {
