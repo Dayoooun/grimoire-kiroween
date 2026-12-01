@@ -1,0 +1,26 @@
+name: refresh data
+on:
+  schedule:
+    - cron: '30 23 * * *'   # 08:30 KST daily
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci
+      - run: npm test
+      - run: node grimoire/scripts/build.js app-grant-hunter
+      - run: node grimoire/scripts/build.js app-hackathon-radar
+      - run: npm run scan
+      - name: commit refreshed data
+        run: |
+          git config user.name "grimoire-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app-*/data/opportunities.json
+          git diff --cached --quiet || git commit -m "data: daily refresh"
+          git push

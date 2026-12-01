@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grimoire — one skeleton, two opportunity radars</title>
+  <link rel="stylesheet" href="grimoire/ui/style.css">
+  <style>
+    .hero { max-width: 980px; margin: 0 auto; padding: 56px 24px 24px; }
+    .hero h1 { font-size: 40px; margin: 18px 0 8px; }
+    .hero p { color: var(--muted); font-size: 18px; max-width: 720px; }
+    .apps { max-width: 980px; margin: 0 auto; padding: 12px 24px 48px; display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .app { display: block; text-decoration: none; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; transition: transform .12s, border-color .12s; }
+    .app:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .app h2 { font-size: 22px; margin-bottom: 6px; }
+    .app p { color: var(--muted); margin: 0 0 12px; }
+    .app .src { font-size: 13px; color: var(--accent); }
+    .how { max-width: 980px; margin: 0 auto; padding: 0 24px 48px; color: var(--muted); }
+    .how ol { padding-left: 20px; }
+    .how code { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <span class="ghost" aria-hidden="true"></span>
+    <h1>Grimoire</h1>
+    <p>A skeleton template for <b>opportunity radars</b>: fetch a public list, normalize it, judge every item against your profile with rules you can read, and show a deadline board that explains itself. Two very different apps rise from the same bones.</p>
+  </section>
+  <section class="apps">
+    <a class="app" href="app-grant-hunter/">
+      <h2>Grant Hunter · 지원사업 사냥꾼</h2>
+      <p>Hundreds of Korean government support programs a week. Grant Hunter banishes the ones locked to another region, hides loans if you want grants, and summons the ones that fit your business.</p>
+      <span class="src">Data: 기업마당 bizinfo.go.kr (public list)</span>
+    </a>
+    <a class="app" href="app-hackathon-radar/">
+      <h2>Hackathon Radar</h2>
+      <p>Every open and upcoming hackathon on Devpost, judged by what you can actually enter: online or not, invite-only or not, prize big enough for your weekend, theme you love.</p>
+      <span class="src">Data: devpost.com public hackathon list</span>
+    </a>
+  </section>
+  <section class="how">
+    <h2>Make your own radar in five steps</h2>
+    <ol>
+      <li><code>node grimoire/new-app.js my-radar</code></li>
+      <li>Edit <code>app-my-radar/app.config.js</code> — title, theme, profile fields</li>
+      <li>Write <code>sources/*.js</code> — one function that returns raw items</li>
+      <li>Write <code>rules.yaml</code> — exclude / boost / flag, each with a human reason</li>
+      <li><code>node grimoire/scripts/build.js app-my-radar</code> and publish the folder</li>
+    </ol>
+    <p><a href="https://github.com/Dayoooun/grimoire-kiroween">Source on GitHub</a> · MIT license · built with Kiro for Kiroween 2026</p>
+  </section>
+</body>
+</html>

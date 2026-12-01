@@ -7,7 +7,7 @@ export const name = 'devpost';
 export const defaults = { source: 'devpost', deadlineZone: 'America/Los_Angeles', org: 'Devpost' };
 
 const UA = 'grimoire-kiroween/0.1 (+https://github.com/Dayoooun/grimoire-kiroween)';
-const URL = 'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&page=';
+const URL = 'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&per_page=40&page=';
 const MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -62,7 +62,7 @@ export function toRaw(h) {
 /** @param {{fixtures?: boolean, dir: string}} opts */
 export async function fetch({ fixtures, dir }) {
   const pages = [];
-  for (let page = 1; page <= 8; page++) {
+  for (let page = 1; page <= 10; page++) {
     let json;
     if (fixtures) {
       try { json = JSON.parse(await readFile(join(dir, 'fixtures', `devpost-p${page}.json`), 'utf8')); } catch { break; }
@@ -74,7 +74,7 @@ export async function fetch({ fixtures, dir }) {
     }
     const list = json.hackathons ?? [];
     pages.push(...list);
-    if (list.length < (json.meta?.per_page ?? 40)) break;
+    if (!list.length || pages.length >= (json.meta?.total_count ?? Infinity)) break;
   }
   return pages.map(toRaw);
 }
