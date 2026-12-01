@@ -168,6 +168,8 @@ repair loops short. The remaining work was done outside Kiro (see the split belo
 Commit timestamps after `15f1bb4` are minutes apart because that work was done by the other
 agent, not typed by hand.
 
+Note: `design.md` (Kiro's own output, kept unedited) says the UI uses "hand-written components". It means plain JavaScript components without a UI framework, not who typed the code; the UI was written by the other AI agent as shown above.
+
 ## Known limitations
 
 - Grant Hunter judges from the list page only (title, region, ministry, dates). Eligibility
