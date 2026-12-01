@@ -1,0 +1,64 @@
+# Grant Hunter rules. Checked top to bottom.
+# exclude beats everything · boost adds weight · flag only explains.
+# ${profile.x} is replaced with the reader's profile value in the browser.
+
+- id: closed
+  when: { field: deadline, op: before_days, value: 0 }
+  effect: exclude
+  reason: 신청 기간이 끝났습니다. The application window has closed.
+
+- id: other-region
+  when: { field: region, op: not_contains, value: ${profile.region} }
+  effect: exclude
+  reason: 다른 지역 기업 전용 공고입니다. Reserved for businesses in another region.
+
+- id: nationwide-ok
+  when: { field: tags, op: equals, value: Nationwide }
+  effect: boost
+  weight: 1
+  reason: 전국 대상 공고라 지역 제한이 없습니다. Open nationwide.
+
+- id: my-region
+  when: { field: region, op: contains, value: ${profile.region} }
+  effect: boost
+  weight: 1
+  reason: 내 지역(${profile.region}) 공고입니다. Your region gets local-only support.
+
+- id: hidden-kind
+  when: { field: tags, op: equals, value: ${profile.hide} }
+  effect: exclude
+  reason: 숨기기로 한 유형(${profile.hide})입니다. You chose to hide this kind of program.
+
+- id: focus-keyword
+  when: { field: title, op: contains, value: ${profile.focus} }
+  effect: boost
+  weight: 2
+  reason: 제목에 내 핵심 키워드(${profile.focus})가 있습니다. Title mentions your keyword.
+
+- id: startup-stage
+  when: { field: tags, op: contains, value: Startup }
+  effect: boost
+  weight: 1
+  reason: 창업기업 대상 공고입니다. Aimed at startups.
+
+- id: cash-support
+  when: { field: tags, op: contains, value: Funding }
+  effect: boost
+  weight: 1
+  reason: 사업화 자금·바우처 등 돈이 나오는 지원입니다. Cash or voucher support.
+
+- id: digital
+  when: { field: tags, op: contains, value: AI / Digital }
+  effect: boost
+  weight: 1
+  reason: AI·디지털 전환 공고입니다. AI / digital transformation program.
+
+- id: closing-soon
+  when: { field: deadline, op: before_days, value: 7 }
+  effect: flag
+  reason: 마감 7일 이내 — 서두르세요. Closes within a week.
+
+- id: rolling
+  when: { field: deadline, op: missing }
+  effect: flag
+  reason: 마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed.

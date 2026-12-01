@@ -28,7 +28,7 @@ grimoire-core is the reusable skeleton template for building "opportunity radar"
 #### Acceptance Criteria
 
 1. THE Normalizer SHALL accept a raw opportunity object and source defaults object as input
-2. THE Normalizer SHALL produce an Opportunity_Model object with fields: id, source, title, url, org, tags (array), region (nullable), deadline (nullable ISO YYYY-MM-DD string), deadlineZone (string), prize (nullable), amountText (nullable), summary, fetchedAt (ISO timestamp)
+2. THE Normalizer SHALL keep tag spelling as given by the source (trimmed, de-duplicated, never lower-cased, so non-Latin tags survive) and SHALL produce an Opportunity_Model object with fields: id, source, title, url, org, tags (array), region (nullable), deadline (nullable ISO YYYY-MM-DD string), deadlineZone (string), prize (nullable), amountText (nullable), summary, fetchedAt (ISO timestamp)
 3. WHEN a field is missing from the raw input, THE Normalizer SHALL set that field to null in the Opportunity_Model
 4. THE Normalizer SHALL never throw an error for any input
 5. WHEN the Normalizer is called twice on the same normalized opportunity, THE Normalizer SHALL produce an equivalent result (idempotence property)

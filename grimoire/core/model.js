@@ -169,18 +169,17 @@ function normalizeTags(tags, title = '(no title)', generateFromTitle = true) {
     return tags
       .map(t => {
         if (t == null) return '';
-        return String(t).toLowerCase().trim();
+        return String(t).trim();
       })
-      .filter(t => t.length > 0);
+      .filter((t, i, all) => t.length > 0 && all.indexOf(t) === i);
   }
   
   // If string, split by comma or wrap in array
   if (typeof tags === 'string') {
     return tags
-      .toLowerCase()
       .split(',')
       .map(t => t.trim())
-      .filter(t => t.length > 0);
+      .filter((t, i, all) => t.length > 0 && all.indexOf(t) === i);
   }
   
   return [];

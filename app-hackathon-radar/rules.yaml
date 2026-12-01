@@ -1,0 +1,61 @@
+# Hackathon Radar rules — same engine as Grant Hunter, different spells.
+
+- id: closed
+  when: { field: deadline, op: before_days, value: 0 }
+  effect: exclude
+  reason: Submissions have closed.
+
+- id: invite-only
+  when: { field: tags, op: equals, value: Invite only }
+  effect: exclude
+  reason: Invite-only event; you need to be on the list.
+
+- id: needs-travel
+  when: { field: tags, op: equals, value: ${profile.travel} }
+  effect: exclude
+  reason: This one needs you on site, and you said you cannot travel.
+
+- id: online-bonus
+  when: { field: tags, op: equals, value: ${profile.mode} }
+  effect: boost
+  weight: 1
+  reason: Matches where you can show up (${profile.mode}).
+
+- id: favorite-theme
+  when: { field: tags, op: equals, value: ${profile.theme} }
+  effect: boost
+  weight: 2
+  reason: Tagged with your favorite theme (${profile.theme}).
+
+- id: big-prize
+  when: { field: tags, op: equals, value: Prize $50k+ }
+  effect: boost
+  weight: 2
+  reason: Prize pool of $50,000 or more.
+
+- id: prize-floor
+  when: { field: tags, op: equals, value: ${profile.minPrize} }
+  effect: boost
+  weight: 1
+  reason: Prize pool meets your floor (${profile.minPrize}).
+
+- id: keyword
+  when: { field: title, op: contains, value: ${profile.keyword} }
+  effect: boost
+  weight: 1
+  reason: Title mentions "${profile.keyword}".
+
+- id: open-now
+  when: { field: tags, op: equals, value: Open now }
+  effect: flag
+  reason: Accepting submissions right now.
+
+- id: last-call
+  when: { field: deadline, op: before_days, value: 4 }
+  effect: flag
+  reason: Last call — closes within 3 days.
+
+- id: long-runway
+  when: { field: deadline, op: after_days, value: 30 }
+  effect: flag
+  reason: More than a month left; plenty of time to build.

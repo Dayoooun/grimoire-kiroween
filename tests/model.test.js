@@ -153,9 +153,9 @@ test('normalize: applies defaults for missing fields', () => {
   assert.strictEqual(result.summary, 'Default summary');
 });
 
-test('normalize: normalizes tags to lowercase array', () => {
-  const result = normalize({ title: 'Test', tags: ['Tech', 'GRANT', 'Web'] });
-  assert.deepStrictEqual(result.tags, ['tech', 'grant', 'web']);
+test('normalize: keeps tag spelling, trims and de-duplicates', () => {
+  const result = normalize({ title: 'Test', tags: [' Tech', 'GRANT', 'Web', 'Tech', '창업'] });
+  assert.deepStrictEqual(result.tags, ['Tech', 'GRANT', 'Web', '창업']);
 });
 
 test('normalize: normalizes date fields', () => {

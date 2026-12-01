@@ -155,20 +155,16 @@ export function parseRules(yamlText) {
         }
       } else if (indent > currentIndent && currentCondition !== null) {
         // Nested under 'when'
-        console.log('DEBUG: nested, key:', key, 'value:', value, 'currentKey:', currentKey, 'currentCondition:', currentCondition);
         if (value === '') {
           // Next line will have the value
           currentKey = key;
-          console.log('DEBUG: set currentKey to', key);
         } else {
           // If currentCondition is an object (for nested fields), set the key
           if (typeof currentCondition === 'object' && !currentKey) {
             currentCondition[key] = parseScalar(value, lineNum, key);
-            console.log('DEBUG: set condition directly', key, '=', currentCondition[key]);
           } else if (currentKey) {
             // We're collecting nested field data, set the value
             currentCondition[currentKey] = parseScalar(value, lineNum, key);
-            console.log('DEBUG: set condition via currentKey', currentKey, '=', currentCondition[currentKey]);
             currentKey = null;
           }
         }
@@ -277,7 +273,7 @@ function validateRule(rule, ruleIndex) {
       errors.push(`${prefix}: invalid operator '${op}' in 'when.op'. Must be one of: ${VALID_OPERATORS.join(', ')}`);
     }
     
-    if (value === undefined || value === null) {
+    if (op !== 'missing' && (value === undefined || value === null)) {
       errors.push(`${prefix}: missing required field 'when.value'`);
     }
   }
@@ -420,7 +416,7 @@ export function validateRules(rules) {
         errors.push(`Rule ${i + 1}: invalid operator '${op}' in 'when.op'. Must be one of: ${VALID_OPERATORS.join(', ')}`);
       }
       
-      if (value === undefined || value === null) {
+      if (op !== 'missing' && (value === undefined || value === null)) {
         errors.push(`Rule ${i + 1}: missing required field 'when.value'`);
       }
     }
