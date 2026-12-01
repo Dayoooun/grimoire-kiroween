@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run core tests when the agent edits core or tests",
+      "description": "Keeps the rule engine honest: any agent edit under grimoire/core or tests reruns node --test so a failing property shows up in the same turn.",
+      "trigger": "PostFileSave",
+      "matcher": "(grimoire/core/.*|tests/.*)\\.js$",
+      "action": { "type": "command", "command": "node --test tests/ 2>&1 | tail -n 25" },
+      "timeout": 120
+    }
+  ]
+}

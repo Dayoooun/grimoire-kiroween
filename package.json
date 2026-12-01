@@ -1,0 +1,15 @@
+{
+  "name": "grimoire-kiroween",
+  "version": "0.1.0",
+  "description": "Grimoire: a skeleton template for opportunity-radar apps, plus two apps built from it (Grant Hunter, Hackathon Radar).",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/",
+    "scan": "node scripts/scan-secrets.js < /dev/null"
+  },
+  "devDependencies": {
+    "fast-check": "^3.23.0"
+  }
+}

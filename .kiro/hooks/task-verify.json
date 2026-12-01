@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Full test suite after each spec task",
+      "description": "When a spec task finishes, run the whole suite (unit + property-based) and both app builds against fixtures, so a task is only 'done' when everything is green.",
+      "trigger": "PostTaskExecution",
+      "action": { "type": "command", "command": "npm test --silent 2>&1 | tail -n 30" },
+      "timeout": 300
+    },
+    {
+      "name": "Remind the template boundary",
+      "description": "Apps must not change grimoire/core. Inject a reminder before each spec task starts.",
+      "trigger": "PreTaskExecution",
+      "action": { "type": "agent", "prompt": "Before you start: if this task touches an app folder, do not edit grimoire/core/. If core needs a change, stop and say so. Mark the task checkbox in tasks.md when done." }
+    }
+  ]
+}
