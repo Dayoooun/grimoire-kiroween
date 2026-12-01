@@ -150,6 +150,18 @@ The cheap model was cheap per token but a long autonomous repair loop still used
 credits. Lesson: on a small budget, spend credits on the spec (it paid for itself) and keep
 repair loops short. The remaining work followed `tasks.md` by hand.
 
+## Known limitations
+
+- Grant Hunter judges from the list page only (title, region, ministry, dates). Eligibility
+  details inside each notice (company age, revenue, industry codes) are not read, so
+  "Summoned" means "worth opening", not "you qualify".
+- Region detection uses the title prefix or a provincial ministry name; a central-ministry
+  program that is in fact regional is treated as nationwide.
+- Tasks 5–11 and both apps were written by hand from `tasks.md` after the free credits ran
+  low; the hooks fired on the Kiro task runs, and the hand-written part ran the same checks
+  through `npm test` and `npm run scan`.
+- Deadlines are dates without times; "today" uses the reader's local date.
+
 ## Run it
 
 ```bash
