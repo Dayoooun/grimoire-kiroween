@@ -207,9 +207,11 @@ function parseScalar(value, lineNum, key) {
     return '';
   }
   
-  // Remove quotes
-  if ((value.startsWith('"') && value.endsWith('"')) ||
-      (value.startsWith("'") && value.endsWith("'"))) {
+  // Remove quotes (single-quoted YAML escapes ' as '')
+  if (value.length >= 2 && value.startsWith("'") && value.endsWith("'")) {
+    return value.slice(1, -1).replace(/''/g, "'");
+  }
+  if (value.length >= 2 && value.startsWith('"') && value.endsWith('"')) {
     return value.slice(1, -1);
   }
   
@@ -350,11 +352,9 @@ function formatScalar(value) {
   
   if (typeof value === 'string') {
     // Check if string needs quoting
-    if (value === '' || value.includes(':') || value.includes('#') || 
-        value.includes('\n') || value.includes('[') || value.includes(']') ||
-        value.includes('{') || value.includes('}') || value.includes('"') ||
-        value === 'true' || value === 'false' ||
-        value === 'null' || value === '~') {
+    if (value === '' || value !== value.trim() || /[:#\n[\]{}"',]/.test(value) ||
+        /^['"]/.test(value) || /^-?\d+(\.\d+)?$/.test(value) ||
+        ['true', 'false', 'yes', 'no', 'null', '~'].includes(value)) {
       return "'" + value.replace(/'/g, "''") + "'";
     }
     return value;

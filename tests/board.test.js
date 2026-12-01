@@ -107,7 +107,7 @@ test('Property 24: Board this-week bucket correctness', () => {
     score: 5
   });
   
-  // 8 days from today (outside 7 days)
+  // 8 days from today (outside 7 days, so this-month)
   const opportunity3 = minimalOpportunity({ 
     id: 'later1',
     deadline: '2026-11-08',
@@ -117,11 +117,11 @@ test('Property 24: Board this-week bucket correctness', () => {
   const result = createBoard([opportunity1, opportunity2, opportunity3], today);
   
   assert.strictEqual(result.thisWeek.length, 2);
-  assert.strictEqual(result.later.length, 1);
+  assert.strictEqual(result.thisMonth.length, 1);
   
   assert.strictEqual(result.thisWeek[0].id, 'week1');
   assert.strictEqual(result.thisWeek[1].id, 'week2');
-  assert.strictEqual(result.later[0].id, 'later1');
+  assert.strictEqual(result.thisMonth[0].id, 'later1');
 });
 
 // Property 25: Board this-month bucket correctness
@@ -347,9 +347,9 @@ test('createBoard: handles missing score field', () => {
   
   const result = createBoard(opportunities, today);
   assert.strictEqual(result.thisWeek.length, 2);
-  // Should still sort, treating undefined score as 0
-  assert.strictEqual(result.thisWeek[0].id, 'no-score');
-  assert.strictEqual(result.thisWeek[1].id, 'with-score');
+  // Same deadline: score descending, undefined score counts as 0
+  assert.strictEqual(result.thisWeek[0].id, 'with-score');
+  assert.strictEqual(result.thisWeek[1].id, 'no-score');
 });
 
 test('createBoard: complex scenario with mixed opportunities', () => {
@@ -368,7 +368,7 @@ test('createBoard: complex scenario with mixed opportunities', () => {
     
     // This month
     minimalOpportunity({ id: 'month-1', deadline: '2026-11-15', score: 12 }),
-    minimalOpportunity({ id: 'month-2', deadline: '2026-12-01', score: 2 }),
+    minimalOpportunity({ id: 'month-2', deadline: '2026-11-30', score: 2 }),
     
     // Later
     minimalOpportunity({ id: 'later-1', deadline: '2027-01-15', score: 15 }),
