@@ -6,15 +6,15 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
 
 ## Tasks
 
-- [ ] 1. Set up project structure and test framework
+- [x] 1. Set up project structure and test framework
   - Create `grimoire/core/` directory structure
   - Create `package.json` with fast-check dev dependency
   - Create `grimoire/core/test-utils.js` with shared test helpers and fast-check arbitraries (arbOpportunity, arbRule)
   - Verify: Run `npm install` and import fast-check in a test file
   - _Requirements: 10.2_
 
-- [ ] 2. Implement opportunity normalizer
-  - [ ] 2.1 Implement `grimoire/core/model.js` with normalize() function
+- [x] 2. Implement opportunity normalizer
+  - [x] 2.1 Implement `grimoire/core/model.js` with normalize() function
     - Create Opportunity_Model type (JSDoc)
     - Implement normalize(raw, defaults) with defensive error handling
     - Apply defaults before setting null for missing fields
@@ -37,8 +37,8 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Test default application (defaults override missing fields)
     - _Requirements: 10.1_
 
-- [ ] 3. Implement rule parser, validator, and printer
-  - [ ] 3.1 Implement `grimoire/core/rules.js` with parseRules(), printRules(), validateRules()
+- [x] 3. Implement rule parser, validator, and printer
+  - [x] 3.1 Implement `grimoire/core/rules.js` with parseRules(), printRules(), validateRules()
     - Create Rule and Condition types (JSDoc)
     - Implement simple YAML parser (list of objects with scalars only)
     - Implement validator for required fields, valid operators, valid effects
@@ -67,7 +67,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Test round-trip with specific rule objects
     - _Requirements: 10.5_
 
-- [ ] 4. Checkpoint - Ensure model and rules tests pass
+- [x] 4. Checkpoint - Ensure model and rules tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 5. Implement rule engine
