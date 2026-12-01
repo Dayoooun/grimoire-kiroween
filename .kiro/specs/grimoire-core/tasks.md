@@ -21,7 +21,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Handle all edge cases (null input, missing fields, invalid types)
     - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 9.4, 9.5, 9.6_
 
-  - [ ]* 2.2 Write property tests for model.js
+  - [x]* 2.2 Write property tests for model.js
     - **Property 1: Normalizer output structure**
     - **Validates: Requirements 1.2**
     - **Property 2: Normalizer handles missing fields**
@@ -31,7 +31,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - **Property 4: Normalizer idempotence**
     - **Validates: Requirements 1.5**
 
-  - [ ]* 2.3 Write unit tests for model.js
+  - [x]* 2.3 Write unit tests for model.js
     - Test specific examples (known input → known output)
     - Test edge cases (empty object, null, undefined, malformed dates)
     - Test default application (defaults override missing fields)
@@ -46,7 +46,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Return errors array instead of throwing
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.1, 3.2_
 
-  - [ ]* 3.2 Write property tests for rules.js
+  - [x]* 3.2 Write property tests for rules.js
     - **Property 5: Rule parser extracts fields correctly**
     - **Validates: Requirements 2.2, 2.3**
     - **Property 6: Rule validation reports missing fields**
@@ -60,7 +60,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - **Property 10: Rule printer/parser round-trip equivalence**
     - **Validates: Requirements 3.2**
 
-  - [ ]* 3.3 Write unit tests for rules.js
+  - [x]* 3.3 Write unit tests for rules.js
     - Test specific YAML examples (valid rules, invalid syntax, missing fields)
     - Test each supported operator
     - Test error message format (includes line numbers, field names)
@@ -70,8 +70,8 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
 - [x] 4. Checkpoint - Ensure model and rules tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 5. Implement rule engine
-  - [ ] 5.1 Implement `grimoire/core/judge.js` with judge() function
+- [x] 5. Implement rule engine
+  - [x] 5.1 Implement `grimoire/core/judge.js` with judge() function
     - Create Verdict and FiredRule types (JSDoc)
     - Implement profile placeholder substitution (${profile.field})
     - Implement condition evaluation for all operators (contains, not_contains, equals, in, before_days, after_days, missing)
@@ -82,7 +82,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Never throw on invalid input
     - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 9.1, 9.2, 9.3_
 
-  - [ ]* 5.2 Write property tests for judge.js
+  - [x]* 5.2 Write property tests for judge.js
     - **Property 11: Judge output structure**
     - **Validates: Requirements 4.2**
     - **Property 12: Judge placeholder substitution**
@@ -104,7 +104,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - **Property 20: Judge score monotonicity with boost rules**
     - **Validates: Requirements 4.12**
 
-  - [ ]* 5.3 Write unit tests for judge.js
+  - [x]* 5.3 Write unit tests for judge.js
     - Test each operator with specific examples
     - Test exclude trumps boost logic
     - Test threshold boundary conditions (score = threshold, score = threshold - 1)
@@ -112,8 +112,8 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Test empty rule list, empty profile
     - _Requirements: 10.3_
 
-- [ ] 6. Implement deadline board
-  - [ ] 6.1 Implement `grimoire/core/board.js` with createBoard() function
+- [x] 6. Implement deadline board
+  - [x] 6.1 Implement `grimoire/core/board.js` with createBoard() function
     - Create Board type (JSDoc)
     - Implement bucketing logic (overdue, today, thisWeek, thisMonth, later, noDeadline)
     - Calculate days remaining for each opportunity
@@ -121,7 +121,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Sort within buckets (deadline asc then score desc for deadline buckets, score desc for no-deadline)
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.10, 5.11_
 
-  - [ ]* 6.2 Write property tests for board.js
+  - [x]* 6.2 Write property tests for board.js
     - **Property 21: Board bucketing is a partition**
     - **Validates: Requirements 5.9**
     - **Property 22: Board overdue bucket correctness**
@@ -141,18 +141,18 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - **Property 29: Board sorting within no-deadline bucket**
     - **Validates: Requirements 5.11**
 
-  - [ ]* 6.3 Write unit tests for board.js
+  - [x]* 6.3 Write unit tests for board.js
     - Test specific date ranges (today, 3 days out, 15 days out, 60 days out)
     - Test null deadline handling
     - Test sorting with equal deadlines (should sort by score)
     - Test empty opportunity list
     - _Requirements: 10.7_
 
-- [ ] 7. Checkpoint - Ensure all core module tests pass
+- [x] 7. Checkpoint - Ensure all core module tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 8. Implement build pipeline orchestration
-  - [ ] 8.1 Create `grimoire/scripts/build.js` with pipeline logic
+- [x] 8. Implement build pipeline orchestration
+  - [x] 8.1 Create `grimoire/scripts/build.js` with pipeline logic
     - Discover all source modules in sources/ directory
     - Execute each source's fetch() function
     - Pass raw opportunities through normalize() with source defaults
@@ -165,7 +165,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Fail build if rules.yaml is invalid
     - _Requirements: 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7_
 
-  - [ ]* 8.2 Write integration tests for build.js
+  - [x]* 8.2 Write integration tests for build.js
     - Create mock source modules with controlled output
     - Test complete pipeline (fetch → normalize → judge → write)
     - Test source error handling (one source fails, others continue)
@@ -173,14 +173,14 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Test output file format (generatedAt, opportunities array)
     - Verify build script can be run with `node scripts/build.js`
 
-- [ ] 9. Implement static UI shell
-  - [ ] 9.1 Create `grimoire/ui/index.html` with app structure
+- [x] 9. Implement static UI shell
+  - [x] 9.1 Create `grimoire/ui/index.html` with app structure
     - Create semantic HTML shell with mounting points
     - Include app.js and style.css as ES modules
     - Add meta tags for viewport and charset
     - _Requirements: 6.1_
 
-  - [ ] 9.2 Implement `grimoire/ui/app.js` with UI logic
+  - [x] 9.2 Implement `grimoire/ui/app.js` with UI logic
     - Implement data loading (fetch data/opportunities.json)
     - Implement board rendering with deadline buckets
     - Implement verdict filters (recommend, maybe, excluded)
@@ -192,7 +192,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Apply theme colors from app.config.js using CSS variables
     - _Requirements: 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9_
 
-  - [ ] 9.3 Create `grimoire/ui/style.css` with Kiroween theme
+  - [x] 9.3 Create `grimoire/ui/style.css` with Kiroween theme
     - Implement dark background with spooky aesthetic
     - Define CSS custom properties for theme colors
     - Implement responsive layout (mobile-first, breakpoint at 768px)
@@ -203,8 +203,8 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Ensure high contrast for readability (AAA compliance)
     - _Requirements: 6.10_
 
-- [ ] 10. Implement app scaffolding script
-  - [ ] 10.1 Create `grimoire/new-app.js` with scaffolding logic
+- [x] 10. Implement app scaffolding script
+  - [x] 10.1 Create `grimoire/new-app.js` with scaffolding logic
     - Accept app name as command-line argument
     - Create app-{name} directory
     - Copy grimoire/ui/ files to new app directory
@@ -216,7 +216,7 @@ This plan breaks down the implementation of grimoire-core into small, verifiable
     - Log success message with next steps
     - _Requirements: 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8_
 
-  - [ ]* 10.2 Write integration test for new-app.js
+  - [x]* 10.2 Write integration test for new-app.js
     - Run scaffolding script with test app name
     - Verify directory structure created
     - Verify all required files exist (index.html, app.config.js, rules.yaml, sources/example.js, data/)

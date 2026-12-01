@@ -43,7 +43,7 @@ grimoire-core is the reusable skeleton template for building "opportunity radar"
 1. THE Rule_Parser SHALL parse a YAML file containing a list of rule objects
 2. THE Rule_Parser SHALL recognize rule objects with fields: id (string), when (object), effect (string), weight (integer), reason (string)
 3. THE Rule_Parser SHALL recognize when objects with fields: field (string), op (string), value (any)
-4. THE Rule_Parser SHALL support operators: contains, not_contains, equals, in, before_days, after_days, missing
+4. THE Rule_Parser SHALL support operators: contains, not_contains, equals, in, before_days, after_days, missing (contains and not_contains compare case-insensitively; equals and in are exact)
 5. THE Rule_Parser SHALL support effects: exclude, boost, flag
 6. WHEN the YAML contains a syntax error, THE Rule_Parser SHALL return an error with the line number
 7. WHEN a rule is missing a required field, THE Rule_Validator SHALL return an error identifying the rule and missing field

@@ -6,7 +6,7 @@
   "license": "MIT",
   "engines": { "node": ">=20" },
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test tests/*.test.js",
     "scan": "node scripts/scan-secrets.js < /dev/null"
   },
   "devDependencies": {

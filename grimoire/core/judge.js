@@ -210,10 +210,10 @@ function evaluateCondition(opportunity, field, op, value, today) {
       return String(opportunityValue) === String(value);
     
     case 'contains':
-      return String(opportunityValue).includes(String(value));
+      return lower(opportunityValue).includes(lower(value));
     
     case 'not_contains':
-      return !String(opportunityValue).includes(String(value));
+      return !lower(opportunityValue).includes(lower(value));
     
     case 'in':
       if (!Array.isArray(value)) {
@@ -235,17 +235,17 @@ function evaluateCondition(opportunity, field, op, value, today) {
  * @returns {boolean}
  */
 function evaluateArrayCondition(array, op, value) {
-  const valueStr = String(value);
+  const valueStr = lower(value);
   
   switch (op) {
     case 'contains':
-      return array.some(item => String(item).includes(valueStr));
+      return array.some(item => lower(item).includes(valueStr));
     
     case 'not_contains':
-      return !array.some(item => String(item).includes(valueStr));
+      return !array.some(item => lower(item).includes(valueStr));
     
     case 'equals':
-      return array.some(item => String(item) === valueStr);
+      return array.some(item => String(item) === String(value));
     
     case 'in':
       if (!Array.isArray(value)) {
@@ -256,6 +256,11 @@ function evaluateArrayCondition(array, op, value) {
     default:
       return false;
   }
+}
+
+/** Case-insensitive text for contains / not_contains. */
+function lower(v) {
+  return String(v).toLowerCase();
 }
 
 /**
