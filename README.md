@@ -16,7 +16,7 @@ Two very different apps rise from the same bones:
 - Live: `https://dayoooun.github.io/grimoire-kiroween/` (landing) ·
   [`/app-grant-hunter/`](https://dayoooun.github.io/grimoire-kiroween/app-grant-hunter/) ·
   [`/app-hackathon-radar/`](https://dayoooun.github.io/grimoire-kiroween/app-hackathon-radar/)
-- Demo video: see the Devpost submission
+- Demo video (2:18): https://youtu.be/gsT_1APRBCg
 - No login, no server, no tracking. Data refreshes daily through a GitHub Action.
 
 ## The problem
