@@ -36,7 +36,7 @@ const VALID_OPERATORS = [
  */
 export function judge(opportunity, rules, profile = {}, today = new Date().toISOString().split('T')[0]) {
   // Handle null/undefined inputs gracefully
-  if (!opportunity || !rules) {
+  if (!opportunity || !Array.isArray(rules)) {
     return {
       verdict: 'maybe',
       score: 0,

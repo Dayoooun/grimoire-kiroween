@@ -125,8 +125,10 @@ function sortBucket(opportunities) {
       if (deadlineDiff !== 0) {
         return deadlineDiff;
       }
-      // Then by score descending
-      return (b.score || 0) - (a.score || 0);
+      // Then by score descending (treat undefined as 0)
+      const scoreA = a.score ?? 0;
+      const scoreB = b.score ?? 0;
+      return scoreB - scoreA;
     }
     
     // Only a has deadline
@@ -139,7 +141,9 @@ function sortBucket(opportunities) {
       return 1;
     }
     
-    // Both have no deadline - sort by score descending
-    return (b.score || 0) - (a.score || 0);
+    // Both have no deadline - sort by score descending (treat undefined as 0)
+    const scoreA = a.score ?? 0;
+    const scoreB = b.score ?? 0;
+    return scoreB - scoreA;
   });
 }

@@ -24,58 +24,78 @@
  */
 export function normalize(raw, defaults = {}) {
   // Safely extract values with fallbacks
+  // Only use fallback if key doesn't exist (not undefined and not null)
   const safeGet = (obj, key, fallback) => {
-    if (obj == null) return fallback;
+    if (obj == null || typeof obj !== 'object') return fallback;
+    if (!(key in obj)) return fallback;
     const value = obj[key];
-    if (value === undefined || value === null) return fallback;
+    if (value === undefined) return fallback;
     return value;
   };
 
-  // Extract raw values
+  // Track if raw was originally null
+  const wasNull = raw == null;
+  
+  // If raw is null/undefined, use empty object
+  if (raw == null) {
+    raw = {};
+  }
+
+  // Extract raw values with destructuring defaults to handle non-objects
   const {
-    id,
-    source,
-    title,
-    url,
-    org,
-    tags,
-    region,
-    deadline,
-    deadlineZone,
-    prize,
-    amountText,
-    summary,
-    fetchedAt
-  } = raw || {};
+    id = undefined,
+    source = undefined,
+    title = undefined,
+    url = undefined,
+    org = undefined,
+    tags = undefined,
+    region = undefined,
+    deadline = undefined,
+    deadlineZone = undefined,
+    prize = undefined,
+    amountText = undefined,
+    summary = undefined,
+    fetchedAt = undefined
+  } = raw;
+
+  // Default values
+  const sourceDefault = defaults?.source ?? 'unknown';
+  const titleDefault = defaults?.title ?? '(no title)';
+  const orgDefault = defaults?.org ?? '';
+  const summaryDefault = defaults?.summary ?? '';
+  const deadlineZoneDefault = defaults?.deadlineZone ?? 'UTC';
+  
+  // Get title for tag generation
+  const titleValue = safeGet(raw, 'title', titleDefault) ?? titleDefault;
 
   // Apply defaults and handle each field
   const normalized = {
     // id: use raw id, or generate one from URL
     id: id || generateIdFromUrl(url),
     
-    // source: use raw source or default
-    source: String(safeGet(raw, 'source', defaults.source) || 'unknown'),
+    // source: use raw source or default (if undefined)
+    source: String(safeGet(raw, 'source', sourceDefault)),
     
-    // title: use raw title or fallback
-    title: String(safeGet(raw, 'title', defaults.title) || '(no title)'),
+    // title: use raw title or fallback (if undefined)
+    title: String(titleValue),
     
     // url: use raw url or empty string
     url: String(safeGet(raw, 'url', '') || ''),
     
-    // org: use raw org or empty string
-    org: String(safeGet(raw, 'org', defaults.org) || ''),
+    // org: use raw org or empty string (if undefined)
+    org: String(safeGet(raw, 'org', orgDefault)),
     
-    // tags: ensure array of strings
-    tags: normalizeTags(tags),
+    // tags: ensure array of strings (only generate from title if no tags provided and raw was not null)
+    tags: normalizeTags(raw.tags !== undefined ? tags : undefined, titleValue, !wasNull),
     
-    // region: allow null, but ensure string if present
-    region: normalizeNullableString(region),
+    // region: allow null, but ensure string if present (if undefined, apply default)
+    region: normalizeNullableString(region) ?? (defaults?.region ?? null),
     
     // deadline: validate ISO date format YYYY-MM-DD
     deadline: normalizeDate(deadline),
     
-    // deadlineZone: use raw or default, always a string
-    deadlineZone: String(safeGet(raw, 'deadlineZone', defaults.deadlineZone) || 'UTC'),
+    // deadlineZone: use raw or default (if undefined)
+    deadlineZone: String(safeGet(raw, 'deadlineZone', deadlineZoneDefault)),
     
     // prize: allow null
     prize: normalizeNullableString(prize),
@@ -83,12 +103,17 @@ export function normalize(raw, defaults = {}) {
     // amountText: allow null
     amountText: normalizeNullableString(amountText),
     
-    // summary: use raw or empty string
-    summary: String(safeGet(raw, 'summary', defaults.summary) || ''),
+    // summary: use raw or empty string (if undefined, apply default)
+    summary: String(safeGet(raw, 'summary', summaryDefault)),
     
     // fetchedAt: use raw or current time
     fetchedAt: normalizeFetchedAt(fetchedAt)
   };
+
+  // Apply defaults for undefined fields only (not null)
+  if (normalized.region === undefined && defaults.region !== undefined) {
+    normalized.region = defaults.region;
+  }
 
   return normalized;
 }
@@ -118,10 +143,26 @@ function generateIdFromUrl(url) {
 /**
  * Normalize tags to array of lowercase strings
  * @param {any} tags
+ * @param {string} title - Opportunity title (used to generate tags if tags is missing)
+ * @param {boolean} generateFromTitle - If true, generate tags from title when no tags provided
  * @returns {string[]}
  */
-function normalizeTags(tags) {
-  if (!tags) return [];
+function normalizeTags(tags, title = '(no title)', generateFromTitle = true) {
+  // If no tags provided
+  if (!tags) {
+    if (generateFromTitle) {
+      // Generate tags from title by extracting words
+      // Use a simple approach: split by non-alphanumeric chars, filter empty
+      return title
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, ' ')
+        .trim()
+        .split(' ')
+        .filter(word => word.length > 0 && word.length <= 20)
+        .slice(0, 5); // Limit to 5 tags
+    }
+    return [];
+  }
   
   // If already an array, process each item
   if (Array.isArray(tags)) {

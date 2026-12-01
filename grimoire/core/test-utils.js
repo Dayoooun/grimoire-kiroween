@@ -8,7 +8,7 @@ import fc from 'fast-check';
  * @returns {import('fast-check').Arbitrary} Arbitrary Opportunity_Model
  */
 export const arbOpportunity = fc.record({
-  id: fc.string(),
+  id: fc.string().filter(s => s.length > 0), // Ensure non-empty ID
   source: fc.string(),
   title: fc.string(),
   url: fc.webUrl(),

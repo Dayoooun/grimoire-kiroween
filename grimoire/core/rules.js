@@ -44,6 +44,7 @@ export function parseRules(yamlText) {
   let currentCondition = null;
   let currentKey = null;
   let currentIndent = 0;
+  let whenIndent = null;
   let ruleIndex = -1;
   
   for (let i = 0; i < lines.length; i++) {
@@ -51,13 +52,13 @@ export function parseRules(yamlText) {
     const lineNum = i + 1;
     const trimmed = line.trim();
     
+    // Calculate indent level
+    const indent = line.search(/\S|$/);
+    
     // Skip empty lines and comments
     if (!trimmed || trimmed.startsWith('#')) {
       continue;
     }
-    
-    // Calculate indent level
-    const indent = line.search(/\S|$/);
     
     // List item (-) starts a new rule
     if (trimmed.startsWith('-')) {
@@ -66,8 +67,20 @@ export function parseRules(yamlText) {
         rules.push(currentRule);
       }
       
+      // Extract id from "- id: value" format
+      let id = undefined;
+      const idMatch = trimmed.match(/^-\s*([^:]+):\s*(.*)$/);
+      if (idMatch) {
+        const field = idMatch[1].trim();
+        const value = idMatch[2].trim();
+        if (field === 'id') {
+          id = parseScalar(value, lineNum, 'id');
+        }
+      }
+      
       // Start new rule
       currentRule = {
+        id: id,
         when: {},
         weight: 0
       };
@@ -75,6 +88,7 @@ export function parseRules(yamlText) {
       currentCondition = null;
       currentKey = null;
       currentIndent = indent;
+      whenIndent = null; // Reset whenIndent for new rule
       continue;
     }
     
@@ -84,11 +98,52 @@ export function parseRules(yamlText) {
       const key = trimmed.substring(0, colonIndex).trim();
       const value = trimmed.substring(colonIndex + 1).trim();
       
-      // Top-level keys (id, when, effect, weight, reason)
-      if (indent === currentIndent) {
-        // Save previous condition if exists
+      // Check if this is a `when:` with an inline object (at any indentation)
+      if (key === 'when' && value.startsWith('{') && value.endsWith('}')) {
+        // This is an inline `when` object - parse it and set as current condition
+        const inlineContent = value.slice(1, -1).trim();
+        currentCondition = {};
+        if (inlineContent) {
+          // Split by comma and parse each key: value pair
+          inlineContent.split(',').forEach(pair => {
+            const colonIdx = pair.indexOf(':');
+            if (colonIdx > 0) {
+              const field = pair.substring(0, colonIdx).trim();
+              const fieldValue = parseScalar(pair.substring(colonIdx + 1).trim(), lineNum, field);
+              currentCondition[field] = fieldValue;
+            }
+          });
+        }
+        // Assign to currentRule.when since we created a new object
+        currentRule.when = currentCondition;
+        currentCondition = null; // Clear to prevent subsequent lines from being added as nested
+        currentKey = null;
+        // Save the indent level for subsequent top-level keys
+        whenIndent = indent;
+        // Continue to next line, which may have top-level keys at the whenIndent level
+        continue;
+      }
+      
+      // Handle `when:` for multi-line format
+      if (key === 'when' && value === '') {
+        // Next line will be a condition field
+        currentCondition = {};
+        currentKey = null;
+        // Track the indent level for 'when' (for multi-line, it's the indent of the when: line)
+        whenIndent = indent;
+        continue;
+      }
+      
+      // Top-level keys (id, when, effect, weight, reason) - check against currentIndent OR whenIndent
+      if (indent === currentIndent || (whenIndent !== null && indent === whenIndent)) {
+        // Save previous nested condition if exists
         if (currentRule && currentCondition && currentKey) {
           currentRule.when[currentKey] = currentCondition;
+          currentCondition = null;
+        } else if (currentRule && currentCondition && !currentKey) {
+          // Empty nested condition (when: was followed immediately by top-level key)
+          currentRule.when = currentCondition;
+          currentCondition = null;
         }
         
         if (key === 'when') {
@@ -100,11 +155,22 @@ export function parseRules(yamlText) {
         }
       } else if (indent > currentIndent && currentCondition !== null) {
         // Nested under 'when'
+        console.log('DEBUG: nested, key:', key, 'value:', value, 'currentKey:', currentKey, 'currentCondition:', currentCondition);
         if (value === '') {
           // Next line will have the value
           currentKey = key;
+          console.log('DEBUG: set currentKey to', key);
         } else {
-          currentCondition[key] = parseScalar(value, lineNum, key);
+          // If currentCondition is an object (for nested fields), set the key
+          if (typeof currentCondition === 'object' && !currentKey) {
+            currentCondition[key] = parseScalar(value, lineNum, key);
+            console.log('DEBUG: set condition directly', key, '=', currentCondition[key]);
+          } else if (currentKey) {
+            // We're collecting nested field data, set the value
+            currentCondition[currentKey] = parseScalar(value, lineNum, key);
+            console.log('DEBUG: set condition via currentKey', currentKey, '=', currentCondition[currentKey]);
+            currentKey = null;
+          }
         }
       }
     }
@@ -132,8 +198,13 @@ export function parseRules(yamlText) {
  * @returns {any}
  */
 function parseScalar(value, lineNum, key) {
-  if (value === '' || value === 'null' || value === '~') {
+  if (value === 'null' || value === '~') {
     return null;
+  }
+  
+  // Keep empty string as empty string (not null)
+  if (value === '') {
+    return '';
   }
   
   // Remove quotes
@@ -159,15 +230,15 @@ function parseScalar(value, lineNum, key) {
     return false;
   }
   
-  // Parse as array [item1, item2] or {item1, item2}
+  // Parse as array [item1, item2]
   if (value.startsWith('[') && value.endsWith(']')) {
     const inner = value.slice(1, -1).trim();
     if (!inner) return [];
     return inner.split(',').map(v => parseScalar(v.trim(), lineNum, key));
   }
   
+  // Parse inline object {key: value} as string
   if (value.startsWith('{') && value.endsWith('}')) {
-    // Inline object - treat as string for simplicity
     return value;
   }
   
@@ -184,7 +255,7 @@ function validateRule(rule, ruleIndex) {
   const errors = [];
   const prefix = `Rule ${ruleIndex + 1}`;
   
-  // Check required fields
+  // Check required fields (empty strings are allowed but will be caught by other checks)
   if (rule.id === undefined || rule.id === null) {
     errors.push(`${prefix}: missing required field 'id'`);
   }
@@ -281,8 +352,8 @@ function formatScalar(value) {
     // Check if string needs quoting
     if (value === '' || value.includes(':') || value.includes('#') || 
         value.includes('\n') || value.includes('[') || value.includes(']') ||
-        value.includes('{') || value.includes('}') || value.includes('\'') ||
-        value.includes('"') || value === 'true' || value === 'false' ||
+        value.includes('{') || value.includes('}') || value.includes('"') ||
+        value === 'true' || value === 'false' ||
         value === 'null' || value === '~') {
       return "'" + value.replace(/'/g, "''") + "'";
     }
