@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T04:34:25.187Z",
+  "generatedAt": "2026-12-06T04:07:31.149Z",
   "app": "grant-hunter",
-  "today": "2026-12-05",
+  "today": "2026-12-06",
   "sources": [
     {
       "name": "bizinfo",
@@ -27,7 +27,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-03-03 ~ 2026-12-31 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -55,7 +55,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-03 ~ 2026-12-09 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -89,7 +89,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-03 ~ 2026-12-09 · 소관 기후에너지환경부 · 수행 한국에너지공단 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -124,7 +124,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-15 · 소관 산업통상부 · 수행 한국무역협회 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -153,7 +153,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 예산 소진시까지 · 소관 제주특별자치도 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -187,7 +187,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-02 ~ 2026-12-31 · 소관 제주특별자치도 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -215,7 +215,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 예산 소진시까지 · 소관 경상북도 · 수행 경상북도경제진흥원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -249,7 +249,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-03 ~ 2026-12-11 · 소관 대전광역시 · 수행 대전정보문화산업진흥원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -284,7 +284,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-12-01 ~ 2026-12-15 · 소관 서울특별시 · 수행 서울시여성가족재단 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -312,7 +312,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 충청남도 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -340,7 +340,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-18 · 소관 과학기술정보통신부 · 수행 캠틱종합기술원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -368,7 +368,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-18 · 소관 과학기술정보통신부 · 수행 캠틱종합기술원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -397,7 +397,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-27 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -432,7 +432,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-01 ~ 2026-12-08 · 소관 경상북도 · 수행 경북IT융합산업기술원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -466,7 +466,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-11 · 소관 경상북도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -500,7 +500,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-12-03 ~ 2026-12-10 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -535,7 +535,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 경상남도 · 수행 직접수행 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -570,7 +570,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -605,7 +605,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-11 ~ 2026-12-09 · 소관 서울특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.142Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -645,7 +645,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-03 ~ 2026-12-14 · 소관 서울특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -674,7 +674,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-03 ~ 2026-12-22 · 소관 경상남도 · 수행 진주시농업기술센터 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -708,7 +708,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-01 ~ 2026-12-15 · 소관 제주특별자치도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -737,7 +737,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-09 · 소관 산업통상부 · 수행 대구디지털혁신진흥원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -772,7 +772,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-01 ~ 2026-12-08 · 소관 전남광주통합특별시 · 수행 한국자동차연구원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -807,7 +807,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-14 · 소관 경상남도 · 수행 경남테크노파크 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -836,7 +836,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-12-01 ~ 2026-12-18 · 소관 문화체육관광부 · 수행 한국콘텐츠진흥원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -870,7 +870,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 예산 소진시까지 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -904,7 +904,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-14 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -932,7 +932,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-02 ~ 2026-12-17 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -960,7 +960,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-09 · 소관 산업통상부 · 수행 구미전자정보기술원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -994,7 +994,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-09 · 소관 산업통상부 · 수행 구미전자정보기술원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1028,7 +1028,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-12-02 ~ 2026-12-08 · 소관 전북특별자치도 · 수행 전북특별자치도경제통상진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1063,7 +1063,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-02 ~ 2026-12-15 · 소관 과학기술정보통신부 · 수행 대전창조경제혁신센터 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -1097,7 +1097,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-16 · 소관 인천광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1125,7 +1125,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 인천광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1153,7 +1153,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1182,7 +1182,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-02 ~ 2026-12-10 · 소관 강원특별자치도 · 수행 강원특별자치도경제진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1217,7 +1217,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-10 · 소관 경상북도 · 수행 경상북도경제진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1252,7 +1252,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-02 ~ 2026-12-23 · 소관 중소벤처기업부 · 수행 창업진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -1287,7 +1287,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-08 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1321,7 +1321,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-28 · 소관 해양수산부 · 수행 수협중앙회 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1351,7 +1351,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 부산광역시 · 수행 부산대학교병원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1386,7 +1386,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-11 · 소관 농림축산식품부 · 수행 한국농수산식품유통공사 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1420,7 +1420,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 예산 소진시까지 · 소관 경기도 · 수행 경기테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1454,7 +1454,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-01 ~ 2026-12-31 · 소관 울산광역시 · 수행 울산테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1482,7 +1482,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-30 ~ 2026-12-18 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1512,7 +1512,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-24 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -1546,7 +1546,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1580,7 +1580,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 전북특별자치도 · 수행 전북테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1614,7 +1614,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1648,7 +1648,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 상시 접수 · 소관 교육부 · 수행 충남테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1683,7 +1683,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-03 ~ 2026-12-15 · 소관 서울특별시 · 수행 서울경제진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1713,7 +1713,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 인천광역시 · 수행 인천테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1741,7 +1741,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 경기도 · 수행 기초자치단체 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1776,7 +1776,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1816,7 +1816,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-11-30 ~ 2026-12-18 · 소관 서울특별시 · 수행 직접수행 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1844,7 +1844,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-30 ~ 2026-12-13 · 소관 부산광역시 · 수행 부산테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1872,7 +1872,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-01 ~ 2026-12-31 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1900,7 +1900,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-01 ~ 2026-12-31 · 소관 산업통상부 · 수행 동물세포실증지원센터 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1929,7 +1929,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-14 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1958,7 +1958,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-14 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1988,7 +1988,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 경기도 · 수행 경기신용보증재단 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2034,7 +2034,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 충청남도 · 수행 충남경제진흥원 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2069,7 +2069,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-30 ~ 2026-12-25 · 소관 충청북도 · 수행 충북테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2097,7 +2097,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-30 ~ 2026-12-10 · 소관 충청남도 · 수행 기초자치단체 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2131,7 +2131,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-09 · 소관 강원특별자치도 · 수행 강원특별자치도경제진흥원 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2165,7 +2165,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-27 ~ 2026-12-16 · 소관 제주특별자치도 · 수행 직접수행 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2193,7 +2193,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 예산 소진시까지 · 소관 인천광역시 · 수행 인천테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2227,7 +2227,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-27 ~ 2026-12-18 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2255,7 +2255,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 상시 접수 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2289,7 +2289,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-30 ~ 2026-12-07 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2324,7 +2324,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-27 ~ 2026-12-11 · 소관 해양수산부 · 수행 한국농수산식품유통공사 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2358,7 +2358,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 차수별 상이 · 소관 조달청 · 수행 직접수행 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2393,7 +2393,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-27 ~ 2026-12-11 · 소관 해양수산부 · 수행 한국농수산식품유통공사 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2428,7 +2428,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-27 ~ 2026-12-11 · 소관 해양수산부 · 수행 수협중앙회 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2463,7 +2463,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-27 ~ 2026-12-11 · 소관 해양수산부 · 수행 수협중앙회 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2498,7 +2498,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-10 · 소관 중소벤처기업부 · 수행 한국중소벤처기업유통원 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2533,7 +2533,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 모집 완료시까지 · 소관 경상남도 · 수행 경남테크노파크 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2568,7 +2568,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2602,7 +2602,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-26 ~ 2026-12-18 · 소관 산업통상부 · 수행 광주테크노파크 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2631,7 +2631,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-18 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2665,7 +2665,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-11-27 ~ 2026-12-08 · 소관 충청남도 · 수행 충청남도경제진흥원 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2700,7 +2700,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-11-30 ~ 2026-12-11 · 소관 전남광주통합특별시 · 수행 전라남도중소기업일자리경제진흥원 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2734,7 +2734,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-15 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2763,7 +2763,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-26 ~ 2026-12-15 · 소관 경상남도 · 수행 김해의생명산업진흥원 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2792,7 +2792,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2827,7 +2827,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2861,7 +2861,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-27 ~ 2026-12-14 · 소관 경기도 · 수행 경기도경제과학진흥원 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2891,7 +2891,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-27 ~ 2026-12-11 · 소관 충청북도 · 수행 충북바이오산학융합원 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2931,7 +2931,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-27 ~ 2026-12-10 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2966,7 +2966,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-16 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3001,7 +3001,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-26 ~ 2026-12-07 · 소관 중소벤처기업부 · 수행 중소기업중앙회 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3035,7 +3035,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-31 · 소관 경기도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3064,7 +3064,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-25 ~ 2026-12-06 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3100,7 +3100,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-12-01 ~ 2026-12-07 · 소관 경상북도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3146,7 +3146,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-30 ~ 2026-12-09 · 소관 제주특별자치도 · 수행 제주콘텐츠진흥원 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3181,7 +3181,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-09 · 소관 해양수산부 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3221,7 +3221,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-23 ~ 2026-12-18 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3249,7 +3249,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-08 ~ 2026-12-17 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3277,7 +3277,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-01 ~ 2026-12-18 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3305,7 +3305,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-20 ~ 2026-12-09 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3339,7 +3339,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 경상북도 · 수행 신용보증기금 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3373,7 +3373,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-23 ~ 2026-12-10 · 소관 기후에너지환경부 · 수행 한국환경공단 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3408,7 +3408,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-07 · 소관 국토교통부 · 수행 한국도로공사 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -3448,7 +3448,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 사업별 상이 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.143Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3482,7 +3482,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-25 ~ 2026-12-10 · 소관 전남광주통합특별시 · 수행 직접수행 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3516,7 +3516,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-25 ~ 2026-12-10 · 소관 전남광주통합특별시 · 수행 직접수행 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3551,7 +3551,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 서울특별시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3591,7 +3591,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-25 ~ 2026-12-10 · 소관 전남광주통합특별시 · 수행 직접수행 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3625,7 +3625,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-10 · 소관 충청북도 · 수행 직접수행 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3660,7 +3660,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-03 ~ 2027-02-02 · 소관 기후에너지환경부 · 수행 한국에너지기술평가원 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3690,7 +3690,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-25 ~ 2026-12-11 · 소관 중소벤처기업부 · 수행 경남테크노파크 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -3737,7 +3737,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-15 ~ 2026-12-24 · 소관 산업통상부 · 수행 한국로봇산업진흥원 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3765,7 +3765,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-19 ~ 2026-12-11 · 소관 부산광역시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3801,7 +3801,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-24 ~ 2026-12-31 · 소관 중소벤처기업부 · 수행 울산창조경제혁신센터 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -3842,7 +3842,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-25 ~ 2026-12-09 · 소관 울산광역시 · 수행 울산창조경제혁신센터 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3882,7 +3882,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-14 · 소관 부산광역시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3910,7 +3910,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-19 ~ 2026-12-08 · 소관 부산광역시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3945,7 +3945,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3981,7 +3981,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 인천광역시 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4021,7 +4021,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-09 · 소관 경기도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4055,7 +4055,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-20 ~ 2026-12-09 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4089,7 +4089,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-14 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4119,7 +4119,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 예산 소진시까지 · 소관 서울특별시 · 수행 서울경제진흥원 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.182Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4159,7 +4159,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-19 ~ 2026-12-11 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4194,7 +4194,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-11-25 ~ 2026-12-08 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4235,7 +4235,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 거제시농업기술센터 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4270,7 +4270,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4305,7 +4305,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4341,7 +4341,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 중소벤처기업부 · 수행 중소벤처기업진흥공단 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -4389,7 +4389,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-11-23 ~ 2026-12-11 · 소관 충청남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4429,7 +4429,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-23 ~ 2026-12-07 · 소관 충청남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4463,7 +4463,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-18 ~ 2026-12-07 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4497,7 +4497,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-11-24 ~ 2026-12-10 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4532,7 +4532,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-12 ~ 2026-12-15 · 소관 경상북도 · 수행 기초자치단체 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4563,7 +4563,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 중소벤처기업부 · 수행 소상공인시장진흥공단 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -4609,7 +4609,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-09 ~ 2026-12-15 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4637,7 +4637,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-23 ~ 2026-12-18 · 소관 전북특별자치도 · 수행 전북테크노파크 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4665,7 +4665,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 예산 소진시까지 · 소관 경기도 · 수행 경기도경제과학진흥원 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4701,7 +4701,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-24 ~ 2026-12-08 · 소관 중소벤처기업부 · 수행 소상공인시장진흥공단 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4737,7 +4737,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-23 ~ 2026-12-14 · 소관 산업통상부 · 수행 창원산업진흥원 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -4778,7 +4778,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-07 ~ 2027-01-06 · 소관 중소벤처기업부 · 수행 중소기업기술정보진흥원 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -4812,7 +4812,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-23 ~ 2026-12-11 · 소관 중소벤처기업부 · 수행 울산창조경제혁신센터 · 등록 2026-11-24",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4848,7 +4848,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 예산 소진시까지 · 소관 강원특별자치도 · 수행 강원특별자치도경제진흥원 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4882,7 +4882,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-16 ~ 2026-12-18 · 소관 금융위원회 · 수행 한국산업은행 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4911,7 +4911,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-23 ~ 2026-12-14 · 소관 개인정보보호위원회 · 수행 한국인터넷진흥원 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -4945,7 +4945,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-20 ~ 2026-12-18 · 소관 전북특별자치도 · 수행 전북특별자치도수산기술연구소 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4974,7 +4974,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-12 ~ 2026-12-13 · 소관 산업통상부 · 수행 건양대학교산학협력단 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -5003,7 +5003,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-03-06 ~ 2026-12-10 · 소관 충청북도 · 수행 충청북도기업진흥원 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5038,7 +5038,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-20 ~ 2026-12-21 · 소관 문화체육관광부 · 수행 광주정보문화산업진흥원 · 등록 2026-11-23",
-      "fetchedAt": "2026-12-05T04:34:25.183Z",
+      "fetchedAt": "2026-12-06T04:07:31.144Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
