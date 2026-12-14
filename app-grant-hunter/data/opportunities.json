@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T10:07:01.066Z",
+  "generatedAt": "2026-12-14T10:54:03.319Z",
   "app": "grant-hunter",
-  "today": "2026-12-13",
+  "today": "2026-12-14",
   "sources": [
     {
       "name": "bizinfo",
@@ -10,6 +10,636 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "bizinfo:PBLN_000000000128381",
+      "source": "bizinfo",
+      "title": "[강원] 삼척시 2027년 삼척형 청년 스타트업 창업 지원사업 참여자 추가 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128381",
+      "org": "강원특별자치도 · 기초자치단체",
+      "tags": [
+        "창업",
+        "Startup",
+        "Regional"
+      ],
+      "region": "강원 (Gangwon)",
+      "deadline": "2026-12-21",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "창업 · 신청기간 2026-12-12 ~ 2026-12-21 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 1,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        },
+        {
+          "id": "stage-match",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128380",
+      "source": "bizinfo",
+      "title": "[강원] 태백시 2027년 태백주도형 청년일자리사업 참여자 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128380",
+      "org": "강원특별자치도 · 기초자치단체",
+      "tags": [
+        "인력",
+        "Regional"
+      ],
+      "region": "강원 (Gangwon)",
+      "deadline": "2026-12-24",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "인력 · 신청기간 2026-12-14 ~ 2026-12-24 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128379",
+      "source": "bizinfo",
+      "title": "[대전] 2027년 마을기업 지정 신청기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128379",
+      "org": "대전광역시 · 직접수행",
+      "tags": [
+        "경영",
+        "Regional"
+      ],
+      "region": "대전 (Daejeon)",
+      "deadline": "2026-12-29",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-22 ~ 2026-12-29 · 소관 대전광역시 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128378",
+      "source": "bizinfo",
+      "title": "[충남] 2027년 (예비)마을기업 지정계획 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128378",
+      "org": "충청남도 · 직접수행",
+      "tags": [
+        "경영",
+        "Regional"
+      ],
+      "region": "충남 (Chungnam)",
+      "deadline": "2026-12-28",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-14 ~ 2026-12-28 · 소관 충청남도 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128377",
+      "source": "bizinfo",
+      "title": "[부산] 소상공인 에너지바우처 지급 신청기간 연장 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128377",
+      "org": "부산광역시 · 직접수행",
+      "tags": [
+        "경영",
+        "Funding",
+        "Small shop",
+        "Regional"
+      ],
+      "region": "부산 (Busan)",
+      "deadline": "2026-12-31",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-09-28 ~ 2026-12-31 · 소관 부산광역시 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "recommend",
+      "score": 2,
+      "fired": [
+        {
+          "id": "my-region",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "내 지역(부산) 공고입니다. Your region gets local-only support."
+        },
+        {
+          "id": "cash-support",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "사업화 자금·바우처 등 돈이 나오는 지원입니다. Cash or voucher support."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128376",
+      "source": "bizinfo",
+      "title": "[경남] 2027년 마을기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128376",
+      "org": "경상남도 · 직접수행",
+      "tags": [
+        "경영",
+        "Regional"
+      ],
+      "region": "경남 (Gyeongnam)",
+      "deadline": "2026-12-30",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-16 ~ 2026-12-30 · 소관 경상남도 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128375",
+      "source": "bizinfo",
+      "title": "2027년 국산의료기기 사용자(의료기관) 임상평가 지원 사업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128375",
+      "org": "보건복지부 · 한국보건산업진흥원",
+      "tags": [
+        "기술",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2027-01-27",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "기술 · 신청기간 2026-12-09 ~ 2027-01-27 · 소관 보건복지부 · 수행 한국보건산업진흥원 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128374",
+      "source": "bizinfo",
+      "title": "[강원] 2027년 마을기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128374",
+      "org": "강원특별자치도 · 직접수행",
+      "tags": [
+        "경영",
+        "Regional"
+      ],
+      "region": "강원 (Gangwon)",
+      "deadline": "2026-12-30",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-14 ~ 2026-12-30 · 소관 강원특별자치도 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128373",
+      "source": "bizinfo",
+      "title": "[제주] 2027년 어업기반정비사업(양식어장자동화시설장비지원) 대상자 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128373",
+      "org": "제주특별자치도 · 직접수행",
+      "tags": [
+        "기술",
+        "Regional"
+      ],
+      "region": "제주 (Jeju)",
+      "deadline": "2026-12-30",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "기술 · 신청기간 2026-12-11 ~ 2026-12-30 · 소관 제주특별자치도 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128372",
+      "source": "bizinfo",
+      "title": "2027년 대한민국 수산대전 참여 유통업체 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128372",
+      "org": "해양수산부 · 한국수산회",
+      "tags": [
+        "경영",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2026-12-28",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-11 ~ 2026-12-28 · 소관 해양수산부 · 수행 한국수산회 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.314Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128371",
+      "source": "bizinfo",
+      "title": "2027년 해양수산연구개발사업 신규과제 통합 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128371",
+      "org": "해양수산부 · 해양수산과학기술진흥원",
+      "tags": [
+        "기술",
+        "R&D",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": null,
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "기술 · 신청기간 세부사업별 상이 · 소관 해양수산부 · 수행 해양수산과학기술진흥원 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        },
+        {
+          "id": "rolling",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128370",
+      "source": "bizinfo",
+      "title": "2027년 공동영농 확산지원 사업자 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128370",
+      "org": "농림축산식품부 · 직접수행",
+      "tags": [
+        "경영",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2027-01-14",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-31 ~ 2027-01-14 · 소관 농림축산식품부 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128369",
+      "source": "bizinfo",
+      "title": "2027년 식품 기능성평가 지원 사업 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128369",
+      "org": "농림축산식품부 · 한국식품연구원",
+      "tags": [
+        "기술",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2027-01-08",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "기술 · 신청기간 2026-12-14 ~ 2027-01-08 · 소관 농림축산식품부 · 수행 한국식품연구원 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128368",
+      "source": "bizinfo",
+      "title": "2027년 서비스 BM 해외진출 지원사업 참가기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128368",
+      "org": "산업통상부 · 대한무역투자진흥공사",
+      "tags": [
+        "경영",
+        "Export",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2026-12-31",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-14 ~ 2026-12-31 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128367",
+      "source": "bizinfo",
+      "title": "[충북] 옥천군 2026년 기업 정주여건 개선사업 추가모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128367",
+      "org": "충청북도 · 기초자치단체",
+      "tags": [
+        "인력",
+        "Regional"
+      ],
+      "region": "충북 (Chungbuk)",
+      "deadline": "2026-12-24",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "인력 · 신청기간 2026-12-10 ~ 2026-12-24 · 소관 충청북도 · 수행 기초자치단체 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128365",
+      "source": "bizinfo",
+      "title": "2026년 6차 상세페이지 제작지원사업 참여기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128365",
+      "org": "중소벤처기업부 · 한국중소벤처기업유통원",
+      "tags": [
+        "내수",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2026-12-23",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "내수 · 신청기간 2026-12-09 ~ 2026-12-23 · 소관 중소벤처기업부 · 수행 한국중소벤처기업유통원 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128364",
+      "source": "bizinfo",
+      "title": "2026년 6차 콘텐츠 제작 지원사업 참여기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128364",
+      "org": "중소벤처기업부 · 한국중소벤처기업유통원",
+      "tags": [
+        "내수",
+        "Nationwide"
+      ],
+      "region": null,
+      "deadline": "2026-12-23",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "내수 · 신청기간 2026-12-09 ~ 2026-12-23 · 소관 중소벤처기업부 · 수행 한국중소벤처기업유통원 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "nationwide-ok",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128363",
+      "source": "bizinfo",
+      "title": "[강원] 2027년 100세시대(인턴형) 노인일자리 지원사업 참여기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128363",
+      "org": "강원특별자치도 · 대한노인회 강원특별자치도연합회",
+      "tags": [
+        "인력",
+        "Regional"
+      ],
+      "region": "강원 (Gangwon)",
+      "deadline": "2026-12-18",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "인력 · 신청기간 2026-12-07 ~ 2026-12-18 · 소관 강원특별자치도 · 수행 대한노인회 강원특별자치도연합회 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        },
+        {
+          "id": "closing-soon",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128362",
+      "source": "bizinfo",
+      "title": "[울산] 2027년 마을기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128362",
+      "org": "울산광역시 · 직접수행",
+      "tags": [
+        "경영",
+        "Regional"
+      ],
+      "region": "울산 (Ulsan)",
+      "deadline": "2026-12-28",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-14 ~ 2026-12-28 · 소관 울산광역시 · 수행 직접수행 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128361",
+      "source": "bizinfo",
+      "title": "[강원] 평창군 2027년 반값 농자재 지원사업 신청 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128361",
+      "org": "강원특별자치도 · 기초자치단체",
+      "tags": [
+        "경영",
+        "Regional"
+      ],
+      "region": "강원 (Gangwon)",
+      "deadline": "2026-12-18",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "경영 · 신청기간 2026-12-01 ~ 2026-12-18 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        },
+        {
+          "id": "closing-soon",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
+        }
+      ]
+    },
+    {
+      "id": "bizinfo:PBLN_000000000128360",
+      "source": "bizinfo",
+      "title": "[전북] 2026년 2차 지역기업 성장사다리 지원사업(수출새싹기업 지원사업) 수출물류비 지원 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128360",
+      "org": "중소벤처기업부 · 전북테크노파크",
+      "tags": [
+        "수출",
+        "Export",
+        "Regional"
+      ],
+      "region": "전북 (Jeonbuk)",
+      "deadline": "2026-12-16",
+      "deadlineZone": "Asia/Seoul",
+      "prize": null,
+      "amountText": null,
+      "summary": "수출 · 신청기간 2026-12-10 ~ 2026-12-16 · 소관 중소벤처기업부 · 수행 전북테크노파크 · 등록 2026-12-14",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "other-region",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
+        },
+        {
+          "id": "closing-soon",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
+        }
+      ]
+    },
     {
       "id": "bizinfo:PBLN_000000000128359",
       "source": "bizinfo",
@@ -26,7 +656,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-11 ~ 2027-01-21 · 소관 중소벤처기업부 · 수행 한국생산기술연구원 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -54,7 +684,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-11 ~ 2027-01-21 · 소관 중소벤처기업부 · 수행 한국로봇산업진흥원 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -82,7 +712,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-08 ~ 2027-01-29 · 소관 고용노동부 · 수행 한국사회적기업진흥원 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -111,7 +741,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-09 ~ 2026-12-22 · 소관 지식재산처 · 수행 한국발명진흥회 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -140,7 +770,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2026-12-31 · 소관 경상북도 · 수행 기초자치단체 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -169,7 +799,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-10 ~ 2026-12-18 · 소관 강원특별자치도 · 수행 강원대학교 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -209,7 +839,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 상시 접수 · 소관 과학기술정보통신부 · 수행 한국방송통신전파진흥원 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -244,7 +874,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-08 ~ 2026-12-20 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -253,6 +883,12 @@
           "effect": "boost",
           "weight": 1,
           "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
+        },
+        {
+          "id": "closing-soon",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
         }
       ]
     },
@@ -274,7 +910,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 산업통상부 · 수행 한국해외자원산업협회 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -314,7 +950,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-12-11 ~ 2027-06-02 · 소관 과학기술정보통신부 · 수행 정보통신기획평가원 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -343,7 +979,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 세부사업별 상이 · 소관 중소벤처기업부 · 수행 직접수행 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -378,7 +1014,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-10 ~ 2026-12-30 · 소관 산업통상부 · 수행 한국전자정보통신산업진흥회 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -413,7 +1049,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-03 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -448,7 +1084,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-10-20 ~ 2026-12-16 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -483,7 +1119,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -523,7 +1159,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-06-29 ~ 2026-12-14 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -558,7 +1194,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 예산 소진시까지 · 소관 지식재산처 · 수행 한국발명진흥회 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -599,7 +1235,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-10 ~ 2026-12-17 · 소관 경상북도 · 수행 경상북도경제진흥원 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -633,7 +1269,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-10 ~ 2027-01-13 · 소관 전남광주통합특별시 · 수행 전남테크노파크 · 등록 2026-12-11",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -662,7 +1298,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-10 ~ 2027-01-08 · 소관 강원특별자치도 · 수행 강원특별자치도경제진흥원 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -698,7 +1334,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-10 ~ 2026-12-22 · 소관 중소벤처기업부 · 수행 대구경북첨단의료산업진흥재단 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -732,7 +1368,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-10 ~ 2026-12-28 · 소관 경상남도 · 수행 경남테크노파크 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -760,7 +1396,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기타 · 신청기간 2026-12-14 ~ 2026-12-15 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -797,7 +1433,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-09 ~ 2026-12-23 · 소관 중소벤처기업부 · 수행 소상공인시장진흥공단 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -838,7 +1474,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-09 ~ 2026-12-31 · 소관 농림축산식품부 · 수행 한국식품안전관리인증원 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -872,7 +1508,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-08 ~ 2026-12-17 · 소관 울산광역시 · 수행 울산대학교 앵커사업단 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -907,7 +1543,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-09 ~ 2026-12-28 · 소관 방송미디어통신위원회 · 수행 한국방송통신전파진흥원 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -936,7 +1572,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2027-01-04 ~ 2027-02-26 · 소관 중소벤처기업부 · 수행 대한도자기타일공업협동조합 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -966,7 +1602,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-09 ~ 2026-12-31 · 소관 중소벤처기업부 · 수행 한국디지털컨버전스협회 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -1007,7 +1643,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-09 ~ 2026-12-29 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1035,7 +1671,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-17 ~ 2026-12-23 · 소관 서울특별시 · 수행 서울특별시사회적경제지원센터 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1063,7 +1699,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2027-01-22 · 소관 국방부 · 수행 한국조달연구원 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1091,7 +1727,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-09 ~ 2026-12-24 · 소관 울산광역시 · 수행 울산테크노파크 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1119,7 +1755,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-09 ~ 2026-12-23 · 소관 경기도 · 수행 직접수행 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1147,7 +1783,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 세종특별자치시 · 수행 직접수행 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1181,7 +1817,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-09 ~ 2026-12-16 · 소관 산업통상부 · 수행 울산테크노파크 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1215,7 +1851,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-21 ~ 2026-12-23 · 소관 인천광역시 · 수행 직접수행 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1243,7 +1879,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-21 ~ 2026-12-23 · 소관 인천광역시 · 수행 직접수행 · 등록 2026-12-10",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1271,7 +1907,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-09 ~ 2026-12-28 · 소관 대구광역시 · 수행 직접수행 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1299,7 +1935,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-04 ~ 2026-12-24 · 소관 대전광역시 · 수행 기초자치단체 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1330,7 +1966,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-08 ~ 2026-12-14 · 소관 전남광주통합특별시 · 수행 광주정보문화산업진흥원 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 4,
       "fired": [
@@ -1382,7 +2018,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-07 ~ 2026-12-18 · 소관 전북특별자치도 · 수행 자동차융합기술원 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1416,7 +2052,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-08 ~ 2026-12-15 · 소관 서울특별시 · 수행 서울특별시사회적경제지원센터 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1450,7 +2086,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-08 ~ 2026-12-15 · 소관 강원특별자치도 · 수행 강원지속가능경제지원센터 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1484,7 +2120,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-08 ~ 2026-12-30 · 소관 기후에너지환경부 · 수행 한국전력공사 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1512,7 +2148,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-08 ~ 2027-01-06 · 소관 경기도 · 수행 부천산업진흥원 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1541,7 +2177,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-08 ~ 2026-12-24 · 소관 인천광역시 · 수행 한국생산기술연구원 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1570,7 +2206,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-08 ~ 2026-12-18 · 소관 전남광주통합특별시 · 수행 전남테크노파크 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -1610,7 +2246,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-04 ~ 2026-12-16 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1644,7 +2280,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2026-12-21 · 소관 부산광역시 · 수행 기초자치단체 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1673,7 +2309,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-15 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1708,7 +2344,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-15 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-09",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1743,7 +2379,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-08 ~ 2026-12-18 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -1784,7 +2420,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-07 ~ 2027-10-29 · 소관 강원특별자치도 · 수행 강원특별자치도경제진흥원 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -1819,7 +2455,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-07 ~ 2026-12-18 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -1860,7 +2496,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2026-12-16 · 소관 충청남도 · 수행 충남경제진흥원 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -1895,7 +2531,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-07 ~ 2026-12-18 · 소관 산업통상부 · 수행 한국패션협회 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1930,7 +2566,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-17 ~ 2027-01-06 · 소관 과학기술정보통신부 · 수행 인공지능산업융합사업단 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1959,7 +2595,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 중소벤처기업부 · 수행 한국중소벤처기업유통원 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1993,7 +2629,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 중소벤처기업부 · 수행 한국중소벤처기업유통원 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2028,7 +2664,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-07 ~ 2027-01-05 · 소관 농촌진흥청 · 수행 직접수행 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2058,7 +2694,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 예산 소진시까지 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -2105,7 +2741,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 서울특별시 · 수행 기초자치단체 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2145,7 +2781,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2026-12-30 · 소관 중소벤처기업부 · 수행 중소벤처기업진흥공단 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2174,7 +2810,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-07 ~ 2026-12-15 · 소관 경상남도 · 수행 김해의생명산업진흥원 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2209,7 +2845,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2027-01-14 · 소관 농림축산식품부 · 수행 한국농어촌공사 · 등록 2026-12-08",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2237,7 +2873,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-04 ~ 2026-12-28 · 소관 과학기술정보통신부 · 수행 한국연구재단 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2266,7 +2902,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-07 ~ 2027-01-06 · 소관 중소벤처기업부 · 수행 전북테크노파크 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2300,7 +2936,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-03-11 ~ 2026-12-31 · 소관 인천광역시 · 수행 인천상공회의소 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2329,7 +2965,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 중소벤처기업부 · 수행 중소기업중앙회 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2365,7 +3001,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 예산 소진시까지 · 소관 경상북도 · 수행 경상북도경제진흥원 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2406,7 +3042,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 모집 완료시까지 · 소관 경상북도 · 수행 경북테크노파크 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2447,7 +3083,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 상시 접수 · 소관 경상북도 · 수행 기초자치단체 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.061Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2482,7 +3118,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 중소벤처기업부 · 수행 대한가구산업협동조합연합회 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2518,7 +3154,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 예산 소진시까지 · 소관 부산광역시 · 수행 부산테크노파크 · 등록 2026-12-07",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -2559,7 +3195,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-03-03 ~ 2026-12-31 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2588,7 +3224,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-15 · 소관 산업통상부 · 수행 한국무역협회 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2623,7 +3259,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 예산 소진시까지 · 소관 제주특별자치도 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2657,7 +3293,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-02 ~ 2026-12-31 · 소관 제주특별자치도 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2685,7 +3321,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 예산 소진시까지 · 소관 경상북도 · 수행 경상북도경제진흥원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2720,7 +3356,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-12-01 ~ 2026-12-15 · 소관 서울특별시 · 수행 서울시여성가족재단 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2754,7 +3390,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 충청남도 · 수행 기초자치단체 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2782,7 +3418,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-18 · 소관 과학기술정보통신부 · 수행 캠틱종합기술원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2816,7 +3452,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-02 ~ 2026-12-18 · 소관 과학기술정보통신부 · 수행 캠틱종합기술원 · 등록 2026-12-04",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2851,7 +3487,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-27 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2886,7 +3522,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-12-04 ~ 2026-12-18 · 소관 경상남도 · 수행 직접수행 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2927,7 +3563,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-07 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -2961,7 +3597,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-03 ~ 2026-12-14 · 소관 서울특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2996,7 +3632,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-03 ~ 2026-12-22 · 소관 경상남도 · 수행 진주시농업기술센터 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3030,7 +3666,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 2026-12-01 ~ 2026-12-15 · 소관 제주특별자치도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3065,7 +3701,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-14 · 소관 경상남도 · 수행 경남테크노파크 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3100,7 +3736,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 2026-12-01 ~ 2026-12-18 · 소관 문화체육관광부 · 수행 한국콘텐츠진흥원 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3140,7 +3776,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 예산 소진시까지 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3174,7 +3810,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-14 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3208,7 +3844,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-02 ~ 2026-12-17 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-12-03",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3243,7 +3879,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-02 ~ 2026-12-15 · 소관 과학기술정보통신부 · 수행 대전창조경제혁신센터 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3283,7 +3919,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-16 · 소관 인천광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3317,7 +3953,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 인천광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3345,7 +3981,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3374,7 +4010,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-02 ~ 2026-12-23 · 소관 중소벤처기업부 · 수행 창업진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "recommend",
       "score": 2,
       "fired": [
@@ -3409,7 +4045,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-18 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3443,7 +4079,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-28 · 소관 해양수산부 · 수행 수협중앙회 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3471,7 +4107,7 @@
       "prize": null,
       "amountText": null,
       "summary": "내수 · 신청기간 예산 소진시까지 · 소관 경기도 · 수행 경기테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3505,7 +4141,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-01 ~ 2026-12-31 · 소관 울산광역시 · 수행 울산테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3533,7 +4169,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-30 ~ 2026-12-18 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3569,7 +4205,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-12-01 ~ 2026-12-24 · 소관 울산광역시 · 수행 기초자치단체 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3603,7 +4239,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 상시 접수 · 소관 교육부 · 수행 충남테크노파크 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3638,7 +4274,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-03 ~ 2026-12-15 · 소관 서울특별시 · 수행 서울경제진흥원 · 등록 2026-12-02",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3674,7 +4310,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-12-01 ~ 2026-12-21 · 소관 인천광역시 · 수행 인천테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3703,7 +4339,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3743,7 +4379,7 @@
       "prize": null,
       "amountText": null,
       "summary": "인력 · 신청기간 2026-11-30 ~ 2026-12-18 · 소관 서울특별시 · 수행 직접수행 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3752,40 +4388,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128213",
-      "source": "bizinfo",
-      "title": "[부산] 2026년 해운항만산업 우수기업 인증 및 지원 사업 역량강화 지원사업 모집 공고(정책연구 2차)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128213",
-      "org": "부산광역시 · 부산테크노파크",
-      "tags": [
-        "경영",
-        "Regional"
-      ],
-      "region": "부산 (Busan)",
-      "deadline": "2026-12-13",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "경영 · 신청기간 2026-11-30 ~ 2026-12-13 · 소관 부산광역시 · 수행 부산테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "my-region",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 지역(부산) 공고입니다. Your region gets local-only support."
         },
         {
           "id": "closing-soon",
@@ -3811,7 +4413,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-12-01 ~ 2026-12-31 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3839,7 +4441,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-12-01 ~ 2026-12-31 · 소관 산업통상부 · 수행 동물세포실증지원센터 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3868,7 +4470,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-14 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3903,7 +4505,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-30 ~ 2026-12-14 · 소관 산업통상부 · 수행 대한무역투자진흥공사 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3939,7 +4541,7 @@
       "prize": null,
       "amountText": null,
       "summary": "금융 · 신청기간 예산 소진시까지 · 소관 경기도 · 수행 경기신용보증재단 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -3986,7 +4588,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-30 ~ 2026-12-25 · 소관 충청북도 · 수행 충북테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4014,7 +4616,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-27 ~ 2026-12-16 · 소관 제주특별자치도 · 수행 직접수행 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4048,7 +4650,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 예산 소진시까지 · 소관 인천광역시 · 수행 인천테크노파크 · 등록 2026-12-01",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4082,7 +4684,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-27 ~ 2026-12-18 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4116,7 +4718,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 상시 접수 · 소관 전북특별자치도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4150,7 +4752,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 차수별 상이 · 소관 조달청 · 수행 직접수행 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4185,7 +4787,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 모집 완료시까지 · 소관 경상남도 · 수행 경남테크노파크 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4220,7 +4822,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4254,7 +4856,7 @@
       "prize": null,
       "amountText": null,
       "summary": "기술 · 신청기간 2026-11-26 ~ 2026-12-18 · 소관 산업통상부 · 수행 광주테크노파크 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4289,7 +4891,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-18 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4329,7 +4931,7 @@
       "prize": null,
       "amountText": null,
       "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-15 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4364,7 +4966,7 @@
       "prize": null,
       "amountText": null,
       "summary": "수출 · 신청기간 2026-11-26 ~ 2026-12-15 · 소관 경상남도 · 수행 김해의생명산업진흥원 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4399,7 +5001,7 @@
       "prize": null,
       "amountText": null,
       "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-30",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
+      "fetchedAt": "2026-12-14T10:54:03.315Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4414,720 +5016,6 @@
           "effect": "boost",
           "weight": 1,
           "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128177",
-      "source": "bizinfo",
-      "title": "[경남] 함안군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128177",
-      "org": "경상남도 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Startup",
-        "Regional"
-      ],
-      "region": "경남 (Gyeongnam)",
-      "deadline": "2026-12-22",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128172",
-      "source": "bizinfo",
-      "title": "[경남] 김해시 2027년 청년창업농 맞춤형 지원사업 공모계획 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128172",
-      "org": "경상남도 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Startup",
-        "Regional"
-      ],
-      "region": "경남 (Gyeongnam)",
-      "deadline": "2026-12-16",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-16 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128169",
-      "source": "bizinfo",
-      "title": "[경기] 화성시 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128169",
-      "org": "경기도 · 기초자치단체",
-      "tags": [
-        "경영",
-        "Regional"
-      ],
-      "region": "경기 (Gyeonggi)",
-      "deadline": "2026-12-31",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "경영 · 신청기간 2026-11-26 ~ 2026-12-31 · 소관 경기도 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128164",
-      "source": "bizinfo",
-      "title": "[전남광주] 신안군 2027년 1차 해양수산사업 공모 변경 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128164",
-      "org": "전남광주통합특별시 · 기초자치단체",
-      "tags": [
-        "경영",
-        "Regional"
-      ],
-      "region": "전남 (Jeonnam)",
-      "deadline": "2026-12-18",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "경영 · 신청기간 2026-11-23 ~ 2026-12-18 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128163",
-      "source": "bizinfo",
-      "title": "[전남광주] 진도군 2027년 해양수산사업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128163",
-      "org": "전남광주통합특별시 · 기초자치단체",
-      "tags": [
-        "경영",
-        "Regional"
-      ],
-      "region": "전남 (Jeonnam)",
-      "deadline": "2026-12-17",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "경영 · 신청기간 2026-12-08 ~ 2026-12-17 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128161",
-      "source": "bizinfo",
-      "title": "[전남광주] 2027년 원예특작분야 사업신청ㆍ접수 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128161",
-      "org": "전남광주통합특별시 · 기초자치단체",
-      "tags": [
-        "경영",
-        "Regional"
-      ],
-      "region": "전남 (Jeonnam)",
-      "deadline": "2026-12-18",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "경영 · 신청기간 2026-12-01 ~ 2026-12-18 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128158",
-      "source": "bizinfo",
-      "title": "[경북] 구미시 2026년 매출채권보험료 지원사업 신청 접수 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128158",
-      "org": "경상북도 · 신용보증기금",
-      "tags": [
-        "금융",
-        "Regional"
-      ],
-      "region": "경북 (Gyeongbuk)",
-      "deadline": null,
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "금융 · 신청기간 예산 소진시까지 · 소관 경상북도 · 수행 신용보증기금 · 등록 2026-11-27",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "rolling",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128154",
-      "source": "bizinfo",
-      "title": "[전남광주] 고흥군 2027년 식량분야 지원 사업 신청ㆍ접수 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128154",
-      "org": "전남광주통합특별시 · 기초자치단체",
-      "tags": [
-        "경영",
-        "Regional"
-      ],
-      "region": "전남 (Jeonnam)",
-      "deadline": null,
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "경영 · 신청기간 사업별 상이 · 소관 전남광주통합특별시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "rolling",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128143",
-      "source": "bizinfo",
-      "title": "2026년 한-스페인 에너지국제공동연구사업 신규지원대상 연구개발과제 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128143",
-      "org": "기후에너지환경부 · 한국에너지기술평가원",
-      "tags": [
-        "기술",
-        "R&D",
-        "Nationwide"
-      ],
-      "region": null,
-      "deadline": "2027-02-02",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "기술 · 신청기간 2026-12-03 ~ 2027-02-02 · 소관 기후에너지환경부 · 수행 한국에너지기술평가원 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "nationwide-ok",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128140",
-      "source": "bizinfo",
-      "title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
-      "org": "산업통상부 · 한국로봇산업진흥원",
-      "tags": [
-        "수출",
-        "Export",
-        "Nationwide"
-      ],
-      "region": null,
-      "deadline": "2026-12-24",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "수출 · 신청기간 2026-12-15 ~ 2026-12-24 · 소관 산업통상부 · 수행 한국로봇산업진흥원 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "nationwide-ok",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128137",
-      "source": "bizinfo",
-      "title": "2026년 창업도시 프로젝트 친환경ㆍ에너지 분야 기술지원 및 장비ㆍSW 지원 프로그램 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128137",
-      "org": "중소벤처기업부 · 울산창조경제혁신센터",
-      "tags": [
-        "기술",
-        "Startup",
-        "AI / Digital",
-        "Nationwide"
-      ],
-      "region": null,
-      "deadline": "2026-12-31",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "기술 · 신청기간 2026-11-24 ~ 2026-12-31 · 소관 중소벤처기업부 · 수행 울산창조경제혁신센터 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "recommend",
-      "score": 3,
-      "fired": [
-        {
-          "id": "nationwide-ok",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        },
-        {
-          "id": "digital",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "AI·디지털 전환 공고입니다. AI / digital transformation program."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128135",
-      "source": "bizinfo",
-      "title": "[부산] 강서구 2027년 청년어촌정착지원 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135",
-      "org": "부산광역시 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Regional"
-      ],
-      "region": "부산 (Busan)",
-      "deadline": "2026-12-14",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-14 · 소관 부산광역시 · 수행 기초자치단체 · 등록 2026-11-26",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "my-region",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 지역(부산) 공고입니다. Your region gets local-only support."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128130",
-      "source": "bizinfo",
-      "title": "[경남] 남해군 2027년 청년 창업농 맞춤형 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128130",
-      "org": "경상남도 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Startup",
-        "Regional"
-      ],
-      "region": "경남 (Gyeongnam)",
-      "deadline": "2026-12-22",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-25 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128129",
-      "source": "bizinfo",
-      "title": "[인천] 영종구 2026년 소상공인 특례보증 지원사업 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128129",
-      "org": "인천광역시 · 기초자치단체",
-      "tags": [
-        "금융",
-        "Loan",
-        "Small shop",
-        "Regional"
-      ],
-      "region": "인천 (Incheon)",
-      "deadline": null,
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "금융 · 신청기간 예산 소진시까지 · 소관 인천광역시 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "hidden-kind",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "숨기기로 한 유형(Loan)입니다. You chose to hide this kind of program."
-        },
-        {
-          "id": "rolling",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128125",
-      "source": "bizinfo",
-      "title": "[강원] 삼척시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125",
-      "org": "강원특별자치도 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Regional"
-      ],
-      "region": "강원 (Gangwon)",
-      "deadline": "2026-12-14",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-14 · 소관 강원특별자치도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "closing-soon",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감 7일 이내 — 서두르세요. Closes within a week."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128124",
-      "source": "bizinfo",
-      "title": "[서울] 2026년 중동상황 대응 수출위기 극복 물류지원금 지원사업 추가 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128124",
-      "org": "서울특별시 · 서울경제진흥원",
-      "tags": [
-        "수출",
-        "Funding",
-        "Export",
-        "Regional"
-      ],
-      "region": "서울 (Seoul)",
-      "deadline": null,
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "수출 · 신청기간 예산 소진시까지 · 소관 서울특별시 · 수행 서울경제진흥원 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "cash-support",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "사업화 자금·바우처 등 돈이 나오는 지원입니다. Cash or voucher support."
-        },
-        {
-          "id": "rolling",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128120",
-      "source": "bizinfo",
-      "title": "[경남] 거제시 2027년 청년 창업농 맞춤형 지원사업 대상자 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128120",
-      "org": "경상남도 · 거제시농업기술센터",
-      "tags": [
-        "창업",
-        "Startup",
-        "Regional"
-      ],
-      "region": "경남 (Gyeongnam)",
-      "deadline": "2026-12-22",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 거제시농업기술센터 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128118",
-      "source": "bizinfo",
-      "title": "[경남] 밀양시 2027년 청년창업농 맞춤형지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128118",
-      "org": "경상남도 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Startup",
-        "Regional"
-      ],
-      "region": "경남 (Gyeongnam)",
-      "deadline": "2026-12-22",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128116",
-      "source": "bizinfo",
-      "title": "[경남] 산청군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128116",
-      "org": "경상남도 · 기초자치단체",
-      "tags": [
-        "창업",
-        "Startup",
-        "Regional"
-      ],
-      "region": "경남 (Gyeongnam)",
-      "deadline": "2026-12-22",
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "창업 · 신청기간 2026-11-24 ~ 2026-12-22 · 소관 경상남도 · 수행 기초자치단체 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 1,
-      "fired": [
-        {
-          "id": "other-region",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "다른 지역 기업 전용 공고입니다. Reserved for businesses in another region."
-        },
-        {
-          "id": "stage-match",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "내 단계(창업) 대상 공고입니다. Aimed at your stage."
-        }
-      ]
-    },
-    {
-      "id": "bizinfo:PBLN_000000000128114",
-      "source": "bizinfo",
-      "title": "2026년 중소기업 정책자금 융자계획 변경 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128114",
-      "org": "중소벤처기업부 · 중소벤처기업진흥공단",
-      "tags": [
-        "금융",
-        "Funding",
-        "Loan",
-        "Nationwide"
-      ],
-      "region": null,
-      "deadline": null,
-      "deadlineZone": "Asia/Seoul",
-      "prize": null,
-      "amountText": null,
-      "summary": "금융 · 신청기간 예산 소진시까지 · 소관 중소벤처기업부 · 수행 중소벤처기업진흥공단 · 등록 2026-11-25",
-      "fetchedAt": "2026-12-13T10:07:01.062Z",
-      "verdict": "excluded",
-      "score": 2,
-      "fired": [
-        {
-          "id": "nationwide-ok",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "전국 대상 공고라 지역 제한이 없습니다. Open nationwide."
-        },
-        {
-          "id": "hidden-kind",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "숨기기로 한 유형(Loan)입니다. You chose to hide this kind of program."
-        },
-        {
-          "id": "cash-support",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "사업화 자금·바우처 등 돈이 나오는 지원입니다. Cash or voucher support."
-        },
-        {
-          "id": "rolling",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "마감일이 공고에 없습니다(상시·예산 소진 시). No fixed deadline listed."
         }
       ]
     }
