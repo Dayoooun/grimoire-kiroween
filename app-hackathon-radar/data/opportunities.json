@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T03:46:31.684Z",
+  "generatedAt": "2027-01-02T03:34:45.933Z",
   "app": "hackathon-radar",
-  "today": "2026-12-31",
+  "today": "2027-01-02",
   "sources": [
     {
       "name": "devpost",
       "ok": true,
-      "count": 151
+      "count": 154
     }
   ],
   "opportunities": [
@@ -30,8 +30,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$10,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Nov 11, 2026 - Jan 11, 2027. 11015 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 11, 2026 - Jan 11, 2027. 11546 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -81,8 +81,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$30,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 01, 2026 - Jan 25, 2027. 9925 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 01, 2026 - Jan 25, 2027. 10407 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 5,
       "fired": [
@@ -138,8 +138,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$25,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Nov 17, 2026 - Jan 12, 2027. 7168 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 17, 2026 - Jan 12, 2027. 7423 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 5,
       "fired": [
@@ -195,8 +195,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$1,700 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 19, 2026 - Jan 18, 2027. 5136 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 19, 2026 - Jan 18, 2027. 5320 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -234,8 +234,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$50,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 18, 2026 - Mar 11, 2027. 3365 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 18, 2026 - Mar 11, 2027. 3738 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 6,
       "fired": [
@@ -297,8 +297,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$66,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Nov 18, 2026 - Feb 01, 2027. 2418 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 18, 2026 - Feb 01, 2027. 2509 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 6,
       "fired": [
@@ -331,63 +331,37 @@
           "effect": "flag",
           "weight": 0,
           "reason": "Accepting submissions right now."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
     {
-      "id": "devpost:32231",
+      "id": "devpost:32103",
       "source": "devpost",
-      "title": "Zyrelyx Global AI Hackathon",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "org": "Zyrelyx",
+      "title": "Syntax Hacks 2026",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "org": "Syntax Hacks Team",
       "tags": [
-        "Machine Learning/AI",
         "Open Ended",
-        "Web",
         "Online",
         "Remote-friendly",
         "Open now",
-        "Prize $10k+"
+        "No cash prize"
       ],
       "region": "Online",
-      "deadline": null,
+      "deadline": "2027-01-17",
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$14,375 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 01 - 31, 2026. 1846 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 5,
+      "summary": "Submission window: Dec 14, 2026 - Jan 17, 2027. 1479 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
       "fired": [
         {
           "id": "online-bonus",
           "effect": "boost",
           "weight": 1,
           "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "prize-floor",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Prize pool meets your floor (Prize $10k+)."
-        },
-        {
-          "id": "keyword",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Title mentions \"AI\"."
         },
         {
           "id": "open-now",
@@ -417,8 +391,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jul 16, 2026 - Jan 15, 2027. 1418 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jul 16, 2026 - Jan 15, 2027. 1448 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -433,43 +407,6 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "open-now",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Accepting submissions right now."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32103",
-      "source": "devpost",
-      "title": "Syntax Hacks 2026",
-      "url": "https://syntax-hacks-2026.devpost.com/",
-      "org": "Syntax Hacks Team",
-      "tags": [
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Open now",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": "2027-01-17",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Dec 14, 2026 - Jan 17, 2027. 1408 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "open-now",
@@ -499,8 +436,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$2,500 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 22, 2026 - Jan 25, 2027. 743 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 22, 2026 - Jan 25, 2027. 814 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -544,8 +481,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$5,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 08, 2026 - Jan 21, 2027. 971 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 08, 2026 - Jan 21, 2027. 1030 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -560,6 +497,45 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "open-now",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Accepting submissions right now."
+        }
+      ]
+    },
+    {
+      "id": "devpost:31873",
+      "source": "devpost",
+      "title": "HackOut! 2027",
+      "url": "https://hackout-branchout.devpost.com/",
+      "org": "BranchOut!",
+      "tags": [
+        "Quantum",
+        "Beginner Friendly",
+        "Social Good",
+        "Online",
+        "Remote-friendly",
+        "Open now",
+        "Prize < $10k"
+      ],
+      "region": "Online",
+      "deadline": "2027-02-01",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$3,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Nov 03, 2026 - Feb 01, 2027. 808 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "open-now",
@@ -589,8 +565,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Nov 15, 2026 - Feb 15, 2027. 757 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 15, 2026 - Feb 15, 2027. 792 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 2,
       "fired": [
@@ -621,35 +597,45 @@
       ]
     },
     {
-      "id": "devpost:31873",
+      "id": "devpost:31134",
       "source": "devpost",
-      "title": "HackOut! 2027",
-      "url": "https://hackout-branchout.devpost.com/",
-      "org": "BranchOut!",
+      "title": "MACHINE AGE",
+      "url": "https://machineage.devpost.com/",
+      "org": "Paramam",
       "tags": [
-        "Quantum",
-        "Beginner Friendly",
-        "Social Good",
+        "Machine Learning/AI",
         "Online",
         "Remote-friendly",
         "Open now",
-        "Prize < $10k"
+        "Prize $10k+"
       ],
       "region": "Online",
-      "deadline": "2027-02-01",
+      "deadline": "2027-03-31",
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$3,000 in prizes",
+      "prize": "$10,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Nov 03, 2026 - Feb 01, 2027. 682 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
+      "summary": "Submission window: Jan 01 - Mar 31, 2027. 666 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 4,
       "fired": [
         {
           "id": "online-bonus",
           "effect": "boost",
           "weight": 1,
           "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "prize-floor",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Prize pool meets your floor (Prize $10k+)."
         },
         {
           "id": "open-now",
@@ -685,8 +671,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Aug 23, 2026 - Jan 02, 2027. 614 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Aug 23, 2026 - Jan 02, 2027. 646 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -730,8 +716,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jul 18, 2026 - Jan 14, 2027. 605 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jul 18, 2026 - Jan 14, 2027. 617 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -776,8 +762,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$40,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Nov 18, 2026 - Jan 20, 2027. 259 registered. Invite only: AWS Partner employees with active APN membership",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 18, 2026 - Jan 20, 2027. 261 registered. Invite only: AWS Partner employees with active APN membership",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 4,
       "fired": [
@@ -829,12 +815,12 @@
         "No cash prize"
       ],
       "region": "Online",
-      "deadline": null,
+      "deadline": "2027-01-02",
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 02 - 31, 2026. 365 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 02, 2026 - Jan 02, 2027. 391 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -849,6 +835,12 @@
           "effect": "flag",
           "weight": 0,
           "reason": "Accepting submissions right now."
+        },
+        {
+          "id": "last-call",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Last call — closes within 3 days."
         }
       ]
     },
@@ -872,8 +864,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 25, 2026 - Jan 14, 2027. 285 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 25, 2026 - Jan 14, 2027. 377 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -923,8 +915,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$CAD 1,900 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 27, 2026 - Jan 03, 2027. 268 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 27, 2026 - Jan 03, 2027. 312 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -949,6 +941,43 @@
       ]
     },
     {
+      "id": "devpost:32340",
+      "source": "devpost",
+      "title": "NUS FinTech Summit 2027",
+      "url": "https://nus-fintech-summit-2027.devpost.com/",
+      "org": "NUS Fintech Society",
+      "tags": [
+        "Fintech",
+        "Online",
+        "Remote-friendly",
+        "Open now",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": "2027-01-12",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": null,
+      "amountText": null,
+      "summary": "Submission window: Dec 23, 2026 - Jan 12, 2027. 299 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "open-now",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Accepting submissions right now."
+        }
+      ]
+    },
+    {
       "id": "devpost:32062",
       "source": "devpost",
       "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
@@ -968,8 +997,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 19, 2026 - Jan 06, 2027. 255 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 19, 2026 - Jan 06, 2027. 282 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1007,8 +1036,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$335 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 20, 2026 - Jan 03, 2027. 248 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 20, 2026 - Jan 03, 2027. 276 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1052,8 +1081,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 10, 2026 - Jan 10, 2027. 242 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 10, 2026 - Jan 10, 2027. 276 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -1084,64 +1113,27 @@
       ]
     },
     {
-      "id": "devpost:32340",
+      "id": "devpost:32495",
       "source": "devpost",
-      "title": "NUS FinTech Summit 2027",
-      "url": "https://nus-fintech-summit-2027.devpost.com/",
-      "org": "NUS Fintech Society",
+      "title": "BeyondTomorrow Summit",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "org": "beyond Tomorrow Summit",
       "tags": [
+        "Enterprise",
         "Fintech",
+        "Health",
         "Online",
         "Remote-friendly",
         "Open now",
-        "No cash prize"
+        "Prize < $10k"
       ],
       "region": "Online",
-      "deadline": "2027-01-12",
+      "deadline": "2027-01-03",
       "deadlineZone": "America/Los_Angeles",
-      "prize": null,
+      "prize": "$1,750 in prizes",
       "amountText": null,
-      "summary": "Submission window: Dec 23, 2026 - Jan 12, 2027. 239 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "open-now",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Accepting submissions right now."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32267",
-      "source": "devpost",
-      "title": "Global Open source competition (Elite Coders Winter of Code)",
-      "url": "https://ecwoc.devpost.com/",
-      "org": "elite coders",
-      "tags": [
-        "Beginner Friendly",
-        "Low/No Code",
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Open now",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": "2026-12-31",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Nov 29 - Dec 31, 2026. 224 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 29, 2026 - Jan 03, 2027. 238 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1185,8 +1177,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "₹ 1,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Nov 29, 2026 - Jan 31, 2027. 199 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 29, 2026 - Jan 31, 2027. 218 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -1207,37 +1199,88 @@
           "effect": "flag",
           "weight": 0,
           "reason": "Accepting submissions right now."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
     {
-      "id": "devpost:31734",
+      "id": "devpost:32320",
       "source": "devpost",
-      "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-      "url": "https://305codefestdec2026.devpost.com/",
-      "org": "COLORSTACKatFIU",
+      "title": "Interloop AI Hackathon",
+      "url": "https://interloop-ai-hackathon.devpost.com/",
+      "org": "Interloop Consulting",
+      "tags": [
+        "Cybersecurity",
+        "E-commerce/Retail",
+        "Machine Learning/AI",
+        "In-person",
+        "Needs travel",
+        "Open now",
+        "Prize $50k+"
+      ],
+      "region": "Gurugram, Delhi NCR (Exact Venue TBA)",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 65,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 01 - 07, 2027. 160 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 5,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "big-prize",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Prize pool of $50,000 or more."
+        },
+        {
+          "id": "keyword",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Title mentions \"AI\"."
+        },
+        {
+          "id": "open-now",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Accepting submissions right now."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32141",
+      "source": "devpost",
+      "title": "unihacks",
+      "url": "https://unihacks-youth.devpost.com/",
+      "org": "VidOpt LLC",
       "tags": [
         "Beginner Friendly",
-        "Cybersecurity",
         "Education",
+        "Social Good",
         "Online",
         "Remote-friendly",
         "Open now",
         "No cash prize"
       ],
       "region": "Online",
-      "deadline": null,
+      "deadline": "2027-01-25",
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 01 - 31, 2026. 150 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 15, 2026 - Jan 25, 2027. 152 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1275,8 +1318,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 04, 2026 - Feb 12, 2027. 143 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 04, 2026 - Feb 12, 2027. 151 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -1307,94 +1350,6 @@
       ]
     },
     {
-      "id": "devpost:32141",
-      "source": "devpost",
-      "title": "unihacks",
-      "url": "https://unihacks-youth.devpost.com/",
-      "org": "VidOpt LLC",
-      "tags": [
-        "Beginner Friendly",
-        "Education",
-        "Social Good",
-        "Online",
-        "Remote-friendly",
-        "Open now",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": "2027-01-25",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Nov 15, 2026 - Jan 25, 2027. 141 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "open-now",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Accepting submissions right now."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32350",
-      "source": "devpost",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "org": "Cal Poly San Luis Obispo",
-      "tags": [
-        "Machine Learning/AI",
-        "Online",
-        "Remote-friendly",
-        "Open now",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$1,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Dec 08 - 31, 2026. 123 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 4,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "keyword",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Title mentions \"AI\"."
-        },
-        {
-          "id": "open-now",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Accepting submissions right now."
-        }
-      ]
-    },
-    {
       "id": "devpost:32470",
       "source": "devpost",
       "title": "VentureForge: Winter Break Startup Challenge",
@@ -1414,53 +1369,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 27, 2026 - Jan 03, 2027. 117 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "open-now",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Accepting submissions right now."
-        },
-        {
-          "id": "last-call",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Last call — closes within 3 days."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32495",
-      "source": "devpost",
-      "title": "BeyondTomorrow Summit",
-      "url": "https://beyondtomorrow-summit.devpost.com/",
-      "org": "beyond Tomorrow Summit",
-      "tags": [
-        "Enterprise",
-        "Fintech",
-        "Health",
-        "Online",
-        "Remote-friendly",
-        "Open now",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": "2027-01-03",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$1,750 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Dec 29, 2026 - Jan 03, 2027. 104 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 27, 2026 - Jan 03, 2027. 150 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1504,8 +1414,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 20, 2026 - Jan 05, 2027. 103 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Dec 20, 2026 - Jan 05, 2027. 124 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1520,6 +1430,12 @@
           "effect": "flag",
           "weight": 0,
           "reason": "Accepting submissions right now."
+        },
+        {
+          "id": "last-call",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Last call — closes within 3 days."
         }
       ]
     },
@@ -1543,8 +1459,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Nov 04, 2026 - Jun 26, 2027. 82 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Nov 04, 2026 - Jun 26, 2027. 95 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1569,27 +1485,72 @@
       ]
     },
     {
-      "id": "devpost:32483",
+      "id": "devpost:32209",
       "source": "devpost",
-      "title": "UEC BuildFest",
-      "url": "https://uec-buildfest.devpost.com/",
-      "org": "not yet",
+      "title": "JanHacks™ 2027",
+      "url": "https://janhacks-2027.devpost.com/",
+      "org": "JanHacks",
       "tags": [
-        "Blockchain",
-        "Cybersecurity",
-        "Machine Learning/AI",
+        "Beginner Friendly",
+        "Design",
+        "Open Ended",
         "Online",
         "Remote-friendly",
         "Open now",
         "No cash prize"
       ],
       "region": "Online",
-      "deadline": "2027-01-03",
+      "deadline": "2027-03-01",
       "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 0 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Dec 27, 2026 - Jan 03, 2027. 21 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 01 - Mar 01, 2027. 73 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "open-now",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Accepting submissions right now."
+        },
+        {
+          "id": "long-runway",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "More than a month left; plenty of time to build."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32031",
+      "source": "devpost",
+      "title": "Steel City Codes Healthcare Hackathon",
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "org": "Steel City Codes",
+      "tags": [
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI",
+        "Online",
+        "Remote-friendly",
+        "Open now",
+        "Prize < $10k"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$680 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 01 - 15, 2027. 43 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -1610,12 +1571,135 @@
           "effect": "flag",
           "weight": 0,
           "reason": "Accepting submissions right now."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32483",
+      "source": "devpost",
+      "title": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "org": "not yet",
+      "tags": [
+        "Blockchain",
+        "Cybersecurity",
+        "Machine Learning/AI",
+        "Online",
+        "Remote-friendly",
+        "Open now",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": "2027-01-20",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 0 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Dec 27, 2026 - Jan 20, 2027. 30 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 3,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
         },
         {
-          "id": "last-call",
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "open-now",
           "effect": "flag",
           "weight": 0,
-          "reason": "Last call — closes within 3 days."
+          "reason": "Accepting submissions right now."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32506",
+      "source": "devpost",
+      "title": "Marina Winter STEM Challenge 2027",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "org": "Hack Club Marina Chapter",
+      "tags": [
+        "Beginner Friendly",
+        "Design",
+        "Open Ended",
+        "Online",
+        "Remote-friendly",
+        "Open now",
+        "Prize < $10k"
+      ],
+      "region": "Online",
+      "deadline": "2027-03-20",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$25 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 01 - Mar 20, 2027. 13 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "open-now",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Accepting submissions right now."
+        },
+        {
+          "id": "long-runway",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "More than a month left; plenty of time to build."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32237",
+      "source": "devpost",
+      "title": "New years goal hackothon",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "org": "shrimat koti",
+      "tags": [
+        "Education",
+        "Productivity",
+        "Social Good",
+        "Online",
+        "Remote-friendly",
+        "Open now",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": null,
+      "amountText": null,
+      "summary": "Submission window: Jan 01 - 07, 2027. 12 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "open-now",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "Accepting submissions right now."
         }
       ]
     },
@@ -1639,8 +1723,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$15,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 25 - Feb 11, 2027. 1329 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 25 - Feb 11, 2027. 1461 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -1649,55 +1733,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "prize-floor",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Prize pool meets your floor (Prize $10k+)."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
-      "id": "devpost:31134",
-      "source": "devpost",
-      "title": "MACHINE AGE",
-      "url": "https://machineage.devpost.com/",
-      "org": "Paramam",
-      "tags": [
-        "Machine Learning/AI",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize $10k+"
-      ],
-      "region": "Online",
-      "deadline": "2027-03-31",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$10,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 01 - Mar 31, 2027. 553 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 4,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "favorite-theme",
@@ -1739,8 +1774,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$18,221 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 08 - 10, 2027. 499 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 08 - 10, 2027. 546 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -1784,8 +1819,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 25 - Feb 01, 2027. 473 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 25 - Feb 01, 2027. 493 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -1800,12 +1835,6 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
@@ -1829,8 +1858,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$10,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Feb 02 - 04, 2027. 382 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 02 - 04, 2027. 394 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 2,
       "fired": [
@@ -1868,8 +1897,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$98,382 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 02 - 17, 2027. 290 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 02 - 17, 2027. 366 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 5,
       "fired": [
@@ -1913,8 +1942,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$5,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Mar 01 - 15, 2027. 261 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Mar 01 - 15, 2027. 278 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1946,8 +1975,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$700 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 26 - Mar 26, 2027. 253 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 26 - Mar 26, 2027. 266 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -1985,8 +2014,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$10,200 in prizes",
       "amountText": null,
-      "summary": "Submission window: Feb 06 - 13, 2027. 239 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 06 - 13, 2027. 249 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 5,
       "fired": [
@@ -2036,8 +2065,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "€500 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 20 - 23, 2027. 224 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 20 - 23, 2027. 238 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -2052,44 +2081,6 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:27097",
-      "source": "devpost",
-      "title": "evensonarisnord",
-      "url": "https://evensonarisnord.devpost.com/",
-      "org": "HoustonHacks2026",
-      "tags": [
-        "Communication",
-        "Databases",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": "2026-12-31",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$150 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Dec 31, 2026. 216 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "last-call",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "Last call — closes within 3 days."
         }
       ]
     },
@@ -2113,8 +2104,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 05 - 12, 2027. 176 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 05 - 12, 2027. 186 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -2158,8 +2149,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$68,651 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 15 - 19, 2027. 144 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 15 - 19, 2027. 179 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 5,
       "fired": [
@@ -2203,8 +2194,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "₹ 50,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 13 - 19, 2027. 139 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 13 - 19, 2027. 156 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 4,
       "fired": [
@@ -2213,102 +2204,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "big-prize",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Prize pool of $50,000 or more."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32320",
-      "source": "devpost",
-      "title": "Interloop AI Hackathon",
-      "url": "https://interloop-ai-hackathon.devpost.com/",
-      "org": "Interloop Consulting",
-      "tags": [
-        "Cybersecurity",
-        "E-commerce/Retail",
-        "Machine Learning/AI",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "Prize $50k+"
-      ],
-      "region": "Gurugram, Delhi NCR (Exact Venue TBA)",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 65,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 01 - 07, 2027. 136 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 5,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "big-prize",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Prize pool of $50,000 or more."
-        },
-        {
-          "id": "keyword",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Title mentions \"AI\"."
-        }
-      ]
-    },
-    {
-      "id": "devpost:29135",
-      "source": "devpost",
-      "title": "Brewing Codes 4.0",
-      "url": "https://brewing-codes-4-0.devpost.com/",
-      "org": "HARD MODE",
-      "tags": [
-        "Low/No Code",
-        "Machine Learning/AI",
-        "Web",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize $50k+"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 100,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Mar 12 - 27, 2028. 135 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 5,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "favorite-theme",
@@ -2344,8 +2239,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "₹ 0 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 20 - 24, 2027. 134 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 20 - 24, 2027. 153 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -2360,6 +2255,102 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "keyword",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Title mentions \"AI\"."
+        }
+      ]
+    },
+    {
+      "id": "devpost:29135",
+      "source": "devpost",
+      "title": "Brewing Codes 4.0",
+      "url": "https://brewing-codes-4-0.devpost.com/",
+      "org": "HARD MODE",
+      "tags": [
+        "Low/No Code",
+        "Machine Learning/AI",
+        "Web",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "Prize $50k+"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 100,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Mar 12 - 27, 2028. 136 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 5,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "big-prize",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Prize pool of $50,000 or more."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32360",
+      "source": "devpost",
+      "title": "Students in AI Build Challenge",
+      "url": "https://students-in-ai-build-challenge.devpost.com/",
+      "org": "Students in AI",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "Prize $50k+"
+      ],
+      "region": "Online",
+      "deadline": "2027-02-01",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$73,026 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 09 - Feb 01, 2027. 132 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 6,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "big-prize",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Prize pool of $50,000 or more."
         },
         {
           "id": "keyword",
@@ -2389,8 +2380,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$12,500 in prizes",
       "amountText": null,
-      "summary": "Submission window: May 31 - Jun 17, 2027. 118 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: May 31 - Jun 17, 2027. 127 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -2421,96 +2412,6 @@
       ]
     },
     {
-      "id": "devpost:31918",
-      "source": "devpost",
-      "title": "HackTCNJ 2027",
-      "url": "https://hacktcnj-2027.devpost.com/",
-      "org": "HackTCNJ",
-      "tags": [
-        "Beginner Friendly",
-        "Cybersecurity",
-        "Design",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "The College of New Jersey ",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Feb 27 - 28, 2027. 116 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32360",
-      "source": "devpost",
-      "title": "Students in AI Build Challenge",
-      "url": "https://students-in-ai-build-challenge.devpost.com/",
-      "org": "Students in AI",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize $50k+"
-      ],
-      "region": "Online",
-      "deadline": "2027-02-01",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$73,026 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 09 - Feb 01, 2027. 109 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 6,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "big-prize",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Prize pool of $50,000 or more."
-        },
-        {
-          "id": "keyword",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Title mentions \"AI\"."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
       "id": "devpost:32357",
       "source": "devpost",
       "title": "Innovation AI",
@@ -2530,8 +2431,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 15 - 22, 2027. 105 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 15 - 22, 2027. 122 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 4,
       "fired": [
@@ -2556,27 +2457,27 @@
       ]
     },
     {
-      "id": "devpost:28629",
+      "id": "devpost:31918",
       "source": "devpost",
-      "title": "Tech to Treasure Hackathon",
-      "url": "https://techtotreasure.devpost.com/",
-      "org": "bin to better",
+      "title": "HackTCNJ 2027",
+      "url": "https://hacktcnj-2027.devpost.com/",
+      "org": "HackTCNJ",
       "tags": [
         "Beginner Friendly",
-        "Education",
-        "Social Good",
+        "Cybersecurity",
+        "Design",
         "In-person",
         "Needs travel",
         "Upcoming",
-        "Prize < $10k"
+        "No cash prize"
       ],
-      "region": "Tully Community Branch Library",
+      "region": "The College of New Jersey ",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$450 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Mar 03 - 10, 2027. 95 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 27 - 28, 2027. 121 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2608,8 +2509,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$1,500 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 27 - Feb 24, 2027. 94 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 27 - Feb 24, 2027. 105 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2628,27 +2529,27 @@
       ]
     },
     {
-      "id": "devpost:31141",
+      "id": "devpost:28629",
       "source": "devpost",
-      "title": "HackStorm 3.0: Sense, Think and Act",
-      "url": "https://hackstorm3.devpost.com/",
-      "org": "HackStorm",
+      "title": "Tech to Treasure Hackathon",
+      "url": "https://techtotreasure.devpost.com/",
+      "org": "bin to better",
       "tags": [
-        "DevOps",
-        "IoT",
-        "Robotic Process Automation",
+        "Beginner Friendly",
+        "Education",
+        "Social Good",
         "In-person",
         "Needs travel",
         "Upcoming",
         "Prize < $10k"
       ],
-      "region": "San Francisco, California, USA",
+      "region": "Tully Community Branch Library",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$5,200 in prizes",
+      "prize": "$450 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 15 - 17, 2027. 85 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Mar 03 - 10, 2027. 95 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2680,8 +2581,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "₹ 100,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 08 - 10, 2027. 84 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 08 - 10, 2027. 87 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -2696,6 +2597,78 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Prize pool of $50,000 or more."
+        }
+      ]
+    },
+    {
+      "id": "devpost:31141",
+      "source": "devpost",
+      "title": "HackStorm 3.0: Sense, Think and Act",
+      "url": "https://hackstorm3.devpost.com/",
+      "org": "HackStorm",
+      "tags": [
+        "DevOps",
+        "IoT",
+        "Robotic Process Automation",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "San Francisco, California, USA",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$5,200 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 15 - 17, 2027. 86 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32438",
+      "source": "devpost",
+      "title": "United Hacks V10",
+      "url": "https://unitedhacksv10.devpost.com/",
+      "org": "Hack United",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Open Ended",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "Prize $10k+"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$18,950 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 07 - 09, 2028. 76 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 2,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "prize-floor",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Prize pool meets your floor (Prize $10k+)."
         }
       ]
     },
@@ -2719,8 +2692,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 14 - 21, 2027. 65 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 14 - 21, 2027. 68 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -2733,35 +2706,41 @@
       ]
     },
     {
-      "id": "devpost:28304",
+      "id": "devpost:32081",
       "source": "devpost",
-      "title": "Hoya Hacks 2027",
-      "url": "https://hoya-hacks-2027.devpost.com/",
-      "org": "Hoya Hacks",
+      "title": "DragonHacks 2027: Fire and Ice",
+      "url": "https://dragonhacks-2027.devpost.com/",
+      "org": "Drexel IEEE",
       "tags": [
         "Beginner Friendly",
-        "Open Ended",
-        "Social Good",
+        "IoT",
+        "Machine Learning/AI",
         "In-person",
         "Needs travel",
         "Upcoming",
         "No cash prize"
       ],
-      "region": "Healey Family Student Center",
+      "region": "Bossone Research Ctr - Drexel University",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 22 - 24, 2027. 62 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 16 - 17, 2027. 67 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
-      "score": 0,
+      "score": 2,
       "fired": [
         {
           "id": "needs-travel",
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -2785,8 +2764,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$12,500 in prizes",
       "amountText": null,
-      "summary": "Submission window: Sep 03 - 10, 2027. 61 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Sep 03 - 10, 2027. 66 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 4,
       "fired": [
@@ -2817,80 +2796,35 @@
       ]
     },
     {
-      "id": "devpost:32081",
+      "id": "devpost:28304",
       "source": "devpost",
-      "title": "DragonHacks 2027: Fire and Ice",
-      "url": "https://dragonhacks-2027.devpost.com/",
-      "org": "Drexel IEEE",
+      "title": "Hoya Hacks 2027",
+      "url": "https://hoya-hacks-2027.devpost.com/",
+      "org": "Hoya Hacks",
       "tags": [
         "Beginner Friendly",
-        "IoT",
-        "Machine Learning/AI",
+        "Open Ended",
+        "Social Good",
         "In-person",
         "Needs travel",
         "Upcoming",
         "No cash prize"
       ],
-      "region": "Bossone Research Ctr - Drexel University",
+      "region": "Healey Family Student Center",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 16 - 17, 2027. 60 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 22 - 24, 2027. 64 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
-      "score": 2,
+      "score": 0,
       "fired": [
         {
           "id": "needs-travel",
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32209",
-      "source": "devpost",
-      "title": "JanHacks™ 2027",
-      "url": "https://janhacks-2027.devpost.com/",
-      "org": "JanHacks",
-      "tags": [
-        "Beginner Friendly",
-        "Design",
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": "2027-03-01",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Jan 01 - Mar 01, 2027. 60 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
@@ -2914,8 +2848,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$CAD 10,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Apr 23 - 25, 2027. 57 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Apr 23 - 25, 2027. 58 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -2959,8 +2893,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$300 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 23 - 24, 2027. 55 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 23 - 24, 2027. 57 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -2992,8 +2926,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$2,500 in prizes",
       "amountText": null,
-      "summary": "Submission window: Feb 06, 2027. 55 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 06, 2027. 56 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -3037,8 +2971,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$100 in prizes",
       "amountText": null,
-      "summary": "Submission window: Apr 09 - 11, 2027. 48 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Apr 09 - 11, 2027. 56 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -3076,8 +3010,92 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 24 - 30, 2027. 43 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 24 - 30, 2027. 51 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32499",
+      "source": "devpost",
+      "title": "QuantHacks",
+      "url": "https://quanthacks.devpost.com/",
+      "org": "QuantHacks",
+      "tags": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "Prize $10k+"
+      ],
+      "region": "Online",
+      "deadline": "2027-02-10",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$23,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 10 - Feb 10, 2027. 50 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 4,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "prize-floor",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Prize pool meets your floor (Prize $10k+)."
+        },
+        {
+          "id": "long-runway",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "More than a month left; plenty of time to build."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32431",
+      "source": "devpost",
+      "title": "JerseyJam",
+      "url": "https://jerseyjam.devpost.com/",
+      "org": "NJhackers",
+      "tags": [
+        "Beginner Friendly",
+        "Design",
+        "Open Ended",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$1,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 23 - 30, 2027. 49 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3111,7 +3129,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Dec 20, 2027. 43 registered. Invite only: Invite only (limited space)",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3126,122 +3144,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32431",
-      "source": "devpost",
-      "title": "JerseyJam",
-      "url": "https://jerseyjam.devpost.com/",
-      "org": "NJhackers",
-      "tags": [
-        "Beginner Friendly",
-        "Design",
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$1,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 23 - 30, 2027. 38 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:31612",
-      "source": "devpost",
-      "title": "NTU Beyond Binary Techathon 2027",
-      "url": "https://ntu-beyond-binary-2027.devpost.com/",
-      "org": "NTU Women In Tech",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "Prize $10k+"
-      ],
-      "region": "Singapore",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$10,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Feb 09 - 13, 2027. 37 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 3,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "prize-floor",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Prize pool meets your floor (Prize $10k+)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:31522",
-      "source": "devpost",
-      "title": "WiCS Hackathon",
-      "url": "https://wics-hackathon.devpost.com/",
-      "org": "MLH",
-      "tags": [
-        "Beginner Friendly",
-        "Design",
-        "Education",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": "2027-03-02",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Feb 28 - Mar 02, 2027. 37 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "long-runway",
@@ -3271,8 +3173,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 31 - Feb 01, 2027. 36 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 31 - Feb 01, 2027. 38 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3281,12 +3183,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
@@ -3310,8 +3206,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 29 - Feb 04, 2027. 33 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 29 - Feb 04, 2027. 38 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3326,6 +3222,50 @@
           "effect": "flag",
           "weight": 0,
           "reason": "More than a month left; plenty of time to build."
+        }
+      ]
+    },
+    {
+      "id": "devpost:31612",
+      "source": "devpost",
+      "title": "NTU Beyond Binary Techathon 2027",
+      "url": "https://ntu-beyond-binary-2027.devpost.com/",
+      "org": "NTU Women In Tech",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize $10k+"
+      ],
+      "region": "Singapore",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$10,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 09 - 13, 2027. 38 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 3,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "prize-floor",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Prize pool meets your floor (Prize $10k+)."
         }
       ]
     },
@@ -3349,8 +3289,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$100 in prizes",
       "amountText": null,
-      "summary": "Submission window: Apr 09 - 10, 2027. 32 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Apr 09 - 10, 2027. 38 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3363,72 +3303,41 @@
       ]
     },
     {
-      "id": "devpost:31340",
+      "id": "devpost:31522",
       "source": "devpost",
-      "title": "Hook Em Hacks 2027",
-      "url": "https://hook-em-hacks-2027.devpost.com/",
-      "org": "Hook Em Hacks",
+      "title": "WiCS Hackathon",
+      "url": "https://wics-hackathon.devpost.com/",
+      "org": "MLH",
       "tags": [
-        "Open Ended",
-        "In-person",
-        "Needs travel",
+        "Beginner Friendly",
+        "Design",
+        "Education",
+        "Online",
+        "Remote-friendly",
         "Upcoming",
-        "Prize < $10k"
+        "No cash prize"
       ],
-      "region": "Austin, TX, USA",
-      "deadline": null,
+      "region": "Online",
+      "deadline": "2027-03-02",
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$1,000 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 27 - 28, 2027. 31 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 0,
+      "summary": "Submission window: Feb 28 - Mar 02, 2027. 37 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
       "fired": [
         {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32304",
-      "source": "devpost",
-      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
-      "url": "https://atmhackathon.devpost.com/",
-      "org": "Caitlin Carter",
-      "tags": [
-        "Blockchain",
-        "Fintech",
-        "Machine Learning/AI",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Highline Beta Hub",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$CAD 2,223 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Feb 21 - 28, 2027. 29 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 2,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
         },
         {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+          "id": "long-runway",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
@@ -3452,8 +3361,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 06 - 07, 2027. 28 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 06 - 07, 2027. 32 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -3468,6 +3377,76 @@
           "effect": "boost",
           "weight": 2,
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32304",
+      "source": "devpost",
+      "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+      "url": "https://atmhackathon.devpost.com/",
+      "org": "Caitlin Carter",
+      "tags": [
+        "Blockchain",
+        "Fintech",
+        "Machine Learning/AI",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "Highline Beta Hub",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$CAD 2,223 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 21 - 28, 2027. 31 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 2,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        }
+      ]
+    },
+    {
+      "id": "devpost:31340",
+      "source": "devpost",
+      "title": "Hook Em Hacks 2027",
+      "url": "https://hook-em-hacks-2027.devpost.com/",
+      "org": "Hook Em Hacks",
+      "tags": [
+        "Open Ended",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "Austin, TX, USA",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$1,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 27 - 28, 2027. 31 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
         }
       ]
     },
@@ -3491,8 +3470,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$2,500 in prizes",
       "amountText": null,
-      "summary": "Submission window: Feb 20 - 21, 2027. 24 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 20 - 21, 2027. 25 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3525,8 +3504,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$6,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Feb 27 - 28, 2027. 23 registered. Invite only: Public registration is not open yet.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 27 - 28, 2027. 25 registered. Invite only: Public registration is not open yet.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3541,6 +3520,51 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32411",
+      "source": "devpost",
+      "title": "QTigerTraceX",
+      "url": "https://qtigertracex.devpost.com/",
+      "org": "School of Information Sciences",
+      "tags": [
+        "Low/No Code",
+        "Machine Learning/AI",
+        "Serverless",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize $10k+"
+      ],
+      "region": "Chennai- tamilnadu",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 30,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 02 - 04, 2027. 22 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 3,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "prize-floor",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Prize pool meets your floor (Prize $10k+)."
         }
       ]
     },
@@ -3565,7 +3589,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 20 - 21, 2027. 22 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3598,7 +3622,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 26 - 28, 2027. 22 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3607,84 +3631,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32438",
-      "source": "devpost",
-      "title": "United Hacks V10",
-      "url": "https://unitedhacksv10.devpost.com/",
-      "org": "Hack United",
-      "tags": [
-        "Beginner Friendly",
-        "Education",
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize $10k+"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$18,950 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 07 - 09, 2028. 21 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 2,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "prize-floor",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Prize pool meets your floor (Prize $10k+)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32031",
-      "source": "devpost",
-      "title": "Steel City Codes Healthcare Hackathon",
-      "url": "https://scc-healthcare-hackathon.devpost.com/",
-      "org": "Steel City Codes",
-      "tags": [
-        "Beginner Friendly",
-        "Health",
-        "Machine Learning/AI",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$680 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 01 - 15, 2027. 20 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 3,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -3708,8 +3654,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$80,000 in prizes",
       "amountText": null,
-      "summary": "Submission window: Jan 16 - 17, 2027. 20 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 16 - 17, 2027. 21 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 4,
       "fired": [
@@ -3734,6 +3680,45 @@
       ]
     },
     {
+      "id": "devpost:32027",
+      "source": "devpost",
+      "title": "Civic Hacks 2027",
+      "url": "https://civic-hacks-2027-32027.devpost.com/",
+      "org": "BU Spark!",
+      "tags": [
+        "Databases",
+        "Machine Learning/AI",
+        "Web",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "Boston University- CDS",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$300 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 20 - 21, 2027. 21 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 2,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        }
+      ]
+    },
+    {
       "id": "devpost:32347",
       "source": "devpost",
       "title": "LyfeHacks 2027",
@@ -3754,7 +3739,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jan 22 - 24, 2027. 20 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -3767,35 +3752,33 @@
       ]
     },
     {
-      "id": "devpost:32027",
+      "id": "devpost:32433",
       "source": "devpost",
-      "title": "Civic Hacks 2027",
-      "url": "https://civic-hacks-2027-32027.devpost.com/",
-      "org": "BU Spark!",
+      "title": "VaultHacks",
+      "url": "https://vaulthacks.devpost.com/",
+      "org": "Mahith Meruva",
       "tags": [
-        "Databases",
         "Machine Learning/AI",
-        "Web",
-        "In-person",
-        "Needs travel",
+        "Online",
+        "Remote-friendly",
         "Upcoming",
-        "Prize < $10k"
+        "No cash prize"
       ],
-      "region": "Boston University- CDS",
+      "region": "Online",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$300 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 20 - 21, 2027. 20 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 2,
+      "summary": "Submission window: Mar 13 - 15, 2027. 20 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 3,
       "fired": [
         {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "favorite-theme",
@@ -3806,47 +3789,34 @@
       ]
     },
     {
-      "id": "devpost:32411",
+      "id": "devpost:32297",
       "source": "devpost",
-      "title": "QTigerTraceX",
-      "url": "https://qtigertracex.devpost.com/",
-      "org": "School of Information Sciences",
+      "title": "hack55",
+      "url": "https://hack55.devpost.com/",
+      "org": "hack55",
       "tags": [
-        "Low/No Code",
-        "Machine Learning/AI",
-        "Serverless",
-        "In-person",
-        "Needs travel",
+        "Beginner Friendly",
+        "Social Good",
+        "Online",
+        "Remote-friendly",
         "Upcoming",
-        "Prize $10k+"
+        "No cash prize"
       ],
-      "region": "Chennai- tamilnadu",
-      "deadline": null,
+      "region": "Online",
+      "deadline": "2027-02-01",
       "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 30,000 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 02 - 04, 2027. 18 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 3,
+      "summary": "Submission window: Jan 29 - Feb 01, 2027. 19 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
       "fired": [
         {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "prize-floor",
+          "id": "online-bonus",
           "effect": "boost",
           "weight": 1,
-          "reason": "Prize pool meets your floor (Prize $10k+)."
+          "reason": "Matches where you can show up (Online)."
         }
       ]
     },
@@ -3869,8 +3839,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Mar 06 - 07, 2027. 18 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Mar 06 - 07, 2027. 19 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3879,6 +3849,51 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32464",
+      "source": "devpost",
+      "title": "CODE RED 5.0",
+      "url": "https://code-red-5-0-32464.devpost.com/",
+      "org": "ACIC-VGU Foundation",
+      "tags": [
+        "IoT",
+        "Machine Learning/AI",
+        "Web",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize $50k+"
+      ],
+      "region": "Jaipur, India",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 1,800,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 13 - 17, 2027. 18 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 4,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "big-prize",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Prize pool of $50,000 or more."
         }
       ]
     },
@@ -3902,7 +3917,7 @@
       "prize": "$CAD 3,500 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 30, 2027. 17 registered. Invite only: Accepted hackers on visionhacks.com/apply!",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -3947,7 +3962,7 @@
       "prize": "$3,600 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 30 - 31, 2027. 17 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -3956,88 +3971,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32499",
-      "source": "devpost",
-      "title": "QuantHacks",
-      "url": "https://quanthacks.devpost.com/",
-      "org": "QuantHacks",
-      "tags": [
-        "Beginner Friendly",
-        "Fintech",
-        "Machine Learning/AI",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": "2027-02-10",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$5,040 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 10 - Feb 10, 2027. 17 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 3,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32433",
-      "source": "devpost",
-      "title": "VaultHacks",
-      "url": "https://vaulthacks.devpost.com/",
-      "org": "Mahith Meruva",
-      "tags": [
-        "Machine Learning/AI",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Mar 13 - 15, 2027. 17 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "recommend",
-      "score": 3,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -4062,7 +3995,7 @@
       "prize": "$1 in prizes",
       "amountText": null,
       "summary": "Submission window: Sep 09 - Dec 10, 2027. 17 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4071,44 +4004,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32297",
-      "source": "devpost",
-      "title": "hack55",
-      "url": "https://hack55.devpost.com/",
-      "org": "hack55",
-      "tags": [
-        "Beginner Friendly",
-        "Social Good",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": "2027-02-01",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Jan 29 - Feb 01, 2027. 16 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
         },
         {
           "id": "long-runway",
@@ -4138,8 +4033,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Apr 24 - 30, 2027. 14 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Apr 24 - 30, 2027. 16 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -4164,6 +4059,72 @@
       ]
     },
     {
+      "id": "devpost:30402",
+      "source": "devpost",
+      "title": "nwHacks 2027",
+      "url": "https://nwhacks-2027.devpost.com/",
+      "org": "nwPlus",
+      "tags": [
+        "Web",
+        "Open Ended",
+        "Social Good",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "UBC LSI Life Sciences Institute",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$CAD 1,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 16 - 17, 2027. 13 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32486",
+      "source": "devpost",
+      "title": "Devsprint",
+      "url": "https://devsprint.devpost.com/",
+      "org": "devharbour",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Web",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 0 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 07 - 27, 2027. 13 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        }
+      ]
+    },
+    {
       "id": "devpost:32397",
       "source": "devpost",
       "title": "Build for Illinois 2027",
@@ -4184,7 +4145,7 @@
       "prize": "$2,500 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 29 - 31, 2027. 12 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4218,7 +4179,7 @@
       "prize": "$2 in prizes",
       "amountText": null,
       "summary": "Submission window: Feb 02 - Apr 06, 2027. 12 registered. Invite only: N/A",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4263,7 +4224,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jun 02 - 17, 2027. 12 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4272,39 +4233,6 @@
           "effect": "boost",
           "weight": 1,
           "reason": "Matches where you can show up (Online)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:30402",
-      "source": "devpost",
-      "title": "nwHacks 2027",
-      "url": "https://nwhacks-2027.devpost.com/",
-      "org": "nwPlus",
-      "tags": [
-        "Web",
-        "Open Ended",
-        "Social Good",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "UBC LSI Life Sciences Institute",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$CAD 1,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 16 - 17, 2027. 11 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
         }
       ]
     },
@@ -4328,8 +4256,8 @@
       "deadlineZone": "America/Los_Angeles",
       "prize": "$250 in prizes",
       "amountText": null,
-      "summary": "Submission window: Oct 23 - 24, 2027. 11 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Oct 23 - 24, 2027. 12 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -4348,29 +4276,29 @@
       ]
     },
     {
-      "id": "devpost:32464",
+      "id": "devpost:32492",
       "source": "devpost",
-      "title": "CODE RED 5.0",
-      "url": "https://code-red-5-0-32464.devpost.com/",
-      "org": "ACIC-VGU Foundation",
+      "title": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
+      "url": "https://htcj-las-vegas.devpost.com/",
+      "org": "hack the concrete jungle",
       "tags": [
-        "IoT",
+        "Fintech",
         "Machine Learning/AI",
-        "Web",
+        "Social Good",
         "In-person",
         "Needs travel",
         "Upcoming",
-        "Prize $50k+"
+        "No cash prize"
       ],
-      "region": "Jaipur, India",
+      "region": "Hybrid: Las Vegas + Online (TBC)",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 1,800,000 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 13 - 17, 2027. 10 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Jan 06 - 10, 2027. 10 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
-      "score": 4,
+      "score": 3,
       "fired": [
         {
           "id": "needs-travel",
@@ -4385,10 +4313,10 @@
           "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         },
         {
-          "id": "big-prize",
+          "id": "keyword",
           "effect": "boost",
-          "weight": 2,
-          "reason": "Prize pool of $50,000 or more."
+          "weight": 1,
+          "reason": "Title mentions \"AI\"."
         }
       ]
     },
@@ -4413,7 +4341,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 06 - 07, 2027. 10 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -4451,7 +4379,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 06 - 07, 2027. 10 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4484,7 +4412,7 @@
       "prize": "$9,934 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 19 - 20, 2027. 10 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4493,6 +4421,45 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32471",
+      "source": "devpost",
+      "title": "Ryze Hacks 2027",
+      "url": "https://ryzehacks-27.devpost.com/",
+      "org": "ryze",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Productivity",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": "2027-07-21",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": null,
+      "amountText": null,
+      "summary": "Submission window: Jun 30 - Jul 21, 2027. 10 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "maybe",
+      "score": 1,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "long-runway",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
@@ -4517,7 +4484,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jan 02 - 04, 2027. 8 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4530,35 +4497,112 @@
       ]
     },
     {
-      "id": "devpost:32486",
+      "id": "devpost:32477",
       "source": "devpost",
-      "title": "Devsprint",
-      "url": "https://devsprint.devpost.com/",
-      "org": "devharbour",
+      "title": "Stupid Ideas Hackathon (NYC W27)",
+      "url": "https://stupideas-nyc-w27.devpost.com/",
+      "org": "stupid ideas hackathon",
       "tags": [
         "Beginner Friendly",
         "Open Ended",
+        "Social Good",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "New York, NY, USA",
+      "deadline": "2027-01-17",
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$375 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 17, 2027. 8 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32493",
+      "source": "devpost",
+      "title": "Swift Hacks",
+      "url": "https://swifthacks.devpost.com/",
+      "org": "Swift Hacks",
+      "tags": [
+        "Beginner Friendly",
         "Web",
+        "Machine Learning/AI",
         "Online",
         "Remote-friendly",
         "Upcoming",
         "No cash prize"
       ],
       "region": "Online",
-      "deadline": null,
+      "deadline": "2027-02-07",
       "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 0 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 07 - 27, 2027. 8 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "maybe",
-      "score": 1,
+      "summary": "Submission window: Jan 15 - Feb 07, 2027. 8 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 3,
       "fired": [
         {
           "id": "online-bonus",
           "effect": "boost",
           "weight": 1,
           "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "long-runway",
+          "effect": "flag",
+          "weight": 0,
+          "reason": "More than a month left; plenty of time to build."
+        }
+      ]
+    },
+    {
+      "id": "devpost:30853",
+      "source": "devpost",
+      "title": ".devHacks 2027",
+      "url": "https://devhacks-2027.devpost.com/",
+      "org": ".devClub",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "No cash prize"
+      ],
+      "region": "EITC Building, University of Manitoba",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$CAD 0 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 19 - 21, 2027. 8 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
         }
       ]
     },
@@ -4584,7 +4628,7 @@
       "prize": "$4,600 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 22 - 23, 2027. 7 registered. Invite only: Students in Singapore",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -4623,7 +4667,7 @@
       "prize": "$150 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 25 - Feb 01, 2027. 7 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -4632,44 +4676,6 @@
           "effect": "boost",
           "weight": 1,
           "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
-      "id": "devpost:30853",
-      "source": "devpost",
-      "title": ".devHacks 2027",
-      "url": "https://devhacks-2027.devpost.com/",
-      "org": ".devClub",
-      "tags": [
-        "Beginner Friendly",
-        "Open Ended",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "EITC Building, University of Manitoba",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$CAD 0 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Feb 19 - 21, 2027. 7 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
         }
       ]
     },
@@ -4693,7 +4699,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 20 - 21, 2027. 7 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4726,7 +4732,7 @@
       "prize": "$10,000 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 22 - 24, 2027. 6 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -4751,6 +4757,45 @@
       ]
     },
     {
+      "id": "devpost:32467",
+      "source": "devpost",
+      "title": "CODE RED 5.0 Designathon ",
+      "url": "https://code-red-5-0-designathon-32467.devpost.com/",
+      "org": "Encode",
+      "tags": [
+        "Beginner Friendly",
+        "Design",
+        "Music/Art",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize $50k+"
+      ],
+      "region": "Jaipur",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 19,200,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 23 - 24, 2027. 6 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 2,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "big-prize",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Prize pool of $50,000 or more."
+        }
+      ]
+    },
+    {
       "id": "devpost:32368",
       "source": "devpost",
       "title": "Haxiom Winter Hackathon",
@@ -4771,7 +4816,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jan 30 - 31, 2027. 6 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -4810,7 +4855,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 20, 2027. 6 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4825,6 +4870,45 @@
           "effect": "flag",
           "weight": 0,
           "reason": "More than a month left; plenty of time to build."
+        }
+      ]
+    },
+    {
+      "id": "devpost:31346",
+      "source": "devpost",
+      "title": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
+      "url": "https://htcj-detroit.devpost.com/",
+      "org": "hack the concrete jungle",
+      "tags": [
+        "IoT",
+        "Machine Learning/AI",
+        "Robotic Process Automation",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "No cash prize"
+      ],
+      "region": "Hybrid: Detroit + Online (pending)",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": null,
+      "amountText": null,
+      "summary": "Submission window: Feb 19 - 21, 2027. 6 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 2,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -4849,7 +4933,7 @@
       "prize": "$CAD 0 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 19 - 21, 2027. 6 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4883,7 +4967,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: May 08, 2027. 6 registered. Invite only: Students 16+",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4908,27 +4992,27 @@
       ]
     },
     {
-      "id": "devpost:32477",
+      "id": "devpost:31323",
       "source": "devpost",
-      "title": "Stupid Ideas Hackathon (NYC W27)",
-      "url": "https://stupideas-nyc-w27.devpost.com/",
-      "org": "stupid ideas hackathon",
+      "title": "Stevens QuackHacks 2027",
+      "url": "https://stevens-quackhacks-27.devpost.com/",
+      "org": "Stevens Women in Computer Science",
       "tags": [
         "Beginner Friendly",
-        "Open Ended",
         "Social Good",
+        "Open Ended",
         "In-person",
         "Needs travel",
         "Upcoming",
-        "Prize < $10k"
+        "No cash prize"
       ],
-      "region": "New York, NY, USA",
-      "deadline": "2027-01-17",
+      "region": " SIT - Babbio Building",
+      "deadline": null,
       "deadlineZone": "America/Los_Angeles",
-      "prize": "$375 in prizes",
+      "prize": null,
       "amountText": null,
-      "summary": "Submission window: Jan 17, 2027. 5 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Feb 06 - 07, 2027. 5 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -4937,6 +5021,45 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32000",
+      "source": "devpost",
+      "title": "EagleHacks 2027",
+      "url": "https://eaglehacks2027.devpost.com/",
+      "org": "INIT FGCU",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "Florida Gulf Coast University",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$250 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Mar 12 - 14, 2027. 5 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "excluded",
+      "score": 2,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -4960,7 +5083,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Apr 02 - 03, 2027. 5 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "recommend",
       "score": 3,
       "fired": [
@@ -4979,111 +5102,27 @@
       ]
     },
     {
-      "id": "devpost:32492",
+      "id": "devpost:32273",
       "source": "devpost",
-      "title": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
-      "url": "https://htcj-las-vegas.devpost.com/",
-      "org": "hack the concrete jungle",
-      "tags": [
-        "Fintech",
-        "Machine Learning/AI",
-        "Social Good",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Hybrid: Las Vegas + Online (TBC)",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Jan 06 - 10, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 3,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        },
-        {
-          "id": "keyword",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Title mentions \"AI\"."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32467",
-      "source": "devpost",
-      "title": "CODE RED 5.0 Designathon ",
-      "url": "https://code-red-5-0-designathon-32467.devpost.com/",
-      "org": "Encode",
+      "title": "Build305",
+      "url": "https://build305.devpost.com/",
+      "org": "Build305",
       "tags": [
         "Beginner Friendly",
-        "Design",
-        "Music/Art",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "Prize $50k+"
-      ],
-      "region": "Jaipur",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "₹ 19,200,000 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 23 - 24, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
-      "verdict": "excluded",
-      "score": 2,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "big-prize",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Prize pool of $50,000 or more."
-        }
-      ]
-    },
-    {
-      "id": "devpost:31323",
-      "source": "devpost",
-      "title": "Stevens QuackHacks 2027",
-      "url": "https://stevens-quackhacks-27.devpost.com/",
-      "org": "Stevens Women in Computer Science",
-      "tags": [
-        "Beginner Friendly",
-        "Social Good",
+        "IoT",
         "Open Ended",
         "In-person",
         "Needs travel",
         "Upcoming",
         "No cash prize"
       ],
-      "region": " SIT - Babbio Building",
+      "region": "Venue TBA - Miami, FL",
       "deadline": null,
       "deadlineZone": "America/Los_Angeles",
       "prize": null,
       "amountText": null,
-      "summary": "Submission window: Feb 06 - 07, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "summary": "Submission window: Apr 10 - 11, 2027. 5 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5114,7 +5153,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 05 - 07, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5147,7 +5186,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 27 - 28, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.680Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -5186,7 +5225,7 @@
       "prize": "$CAD 0 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 06 - 07, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5195,84 +5234,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32000",
-      "source": "devpost",
-      "title": "EagleHacks 2027",
-      "url": "https://eaglehacks2027.devpost.com/",
-      "org": "INIT FGCU",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Florida Gulf Coast University",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$250 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Mar 12 - 14, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
-      "verdict": "excluded",
-      "score": 2,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32506",
-      "source": "devpost",
-      "title": "Marina Winter STEM Challenge 2027",
-      "url": "https://marina-stem-winter-2027.devpost.com/",
-      "org": "Hack Club Marina Chapter",
-      "tags": [
-        "Beginner Friendly",
-        "Design",
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "Prize < $10k"
-      ],
-      "region": "Online",
-      "deadline": "2027-03-20",
-      "deadlineZone": "America/Los_Angeles",
-      "prize": "$25 in prizes",
-      "amountText": null,
-      "summary": "Submission window: Jan 01 - Mar 20, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
-      "verdict": "maybe",
-      "score": 1,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "long-runway",
-          "effect": "flag",
-          "weight": 0,
-          "reason": "More than a month left; plenty of time to build."
         }
       ]
     },
@@ -5298,7 +5259,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 20, 2027. 4 registered. Invite only: Application Based",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -5349,7 +5310,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 21, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -5393,7 +5354,7 @@
       "prize": "$250 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 27, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5408,39 +5369,6 @@
           "effect": "flag",
           "weight": 0,
           "reason": "More than a month left; plenty of time to build."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32273",
-      "source": "devpost",
-      "title": "Build305",
-      "url": "https://build305.devpost.com/",
-      "org": "Build305",
-      "tags": [
-        "Beginner Friendly",
-        "IoT",
-        "Open Ended",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Venue TBA - Miami, FL",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Apr 10 - 11, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
-      "verdict": "excluded",
-      "score": 0,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
         }
       ]
     },
@@ -5465,7 +5393,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Apr 17, 2027. 4 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5503,7 +5431,7 @@
       "prize": "$500 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 07, 2027. 3 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5541,7 +5469,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Apr 09 - 11, 2027. 3 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5550,6 +5478,45 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32175",
+      "source": "devpost",
+      "title": "checkpoint 2 — build it better",
+      "url": "https://checkpoint-2.devpost.com/",
+      "org": "Checkpoint",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": null,
+      "amountText": null,
+      "summary": "Submission window: Jul 09 - 11, 2027. 3 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
+      "verdict": "recommend",
+      "score": 3,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -5575,7 +5542,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 20 - 21, 2027. 2 registered. Invite only: Registration Required",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -5620,7 +5587,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 15 - 16, 2027. 2 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 1,
       "fired": [
@@ -5658,7 +5625,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 20 - 21, 2027. 2 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.927Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5667,45 +5634,6 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
-        }
-      ]
-    },
-    {
-      "id": "devpost:32175",
-      "source": "devpost",
-      "title": "checkpoint 2 — build it better",
-      "url": "https://checkpoint-2.devpost.com/",
-      "org": "Checkpoint",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended",
-        "Online",
-        "Remote-friendly",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Online",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Jul 09 - 11, 2027. 2 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
-      "verdict": "recommend",
-      "score": 3,
-      "fired": [
-        {
-          "id": "online-bonus",
-          "effect": "boost",
-          "weight": 1,
-          "reason": "Matches where you can show up (Online)."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -5730,7 +5658,7 @@
       "prize": "₹ 0 in prizes",
       "amountText": null,
       "summary": "Submission window: Jan 06 - 07, 2027. 1 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5764,7 +5692,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jan 08 - 10, 2027. 1 registered. Invite only: SheHacks+ 11 RSVP's",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5774,6 +5702,39 @@
           "weight": 0,
           "reason": "Invite-only event; you need to be on the list."
         },
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32520",
+      "source": "devpost",
+      "title": "CureHacks 2027",
+      "url": "https://curehacks-2027.devpost.com/",
+      "org": "CureOn",
+      "tags": [
+        "Beginner Friendly",
+        "Health",
+        "Social Good",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k"
+      ],
+      "region": "The Fallser Club",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$1,750 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 09 - 10, 2027. 1 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
         {
           "id": "needs-travel",
           "effect": "exclude",
@@ -5804,7 +5765,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jan 09 - 10, 2027. 1 registered. Invite only: Admitted Univ Students, Admitted Graduate Students",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5843,7 +5804,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Jan 23, 2027. 1 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "maybe",
       "score": 1,
       "fired": [
@@ -5852,45 +5813,6 @@
           "effect": "boost",
           "weight": 1,
           "reason": "Matches where you can show up (Online)."
-        }
-      ]
-    },
-    {
-      "id": "devpost:31346",
-      "source": "devpost",
-      "title": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
-      "url": "https://htcj-detroit.devpost.com/",
-      "org": "hack the concrete jungle",
-      "tags": [
-        "IoT",
-        "Machine Learning/AI",
-        "Robotic Process Automation",
-        "In-person",
-        "Needs travel",
-        "Upcoming",
-        "No cash prize"
-      ],
-      "region": "Hybrid: Detroit + Online (pending)",
-      "deadline": null,
-      "deadlineZone": "America/Los_Angeles",
-      "prize": null,
-      "amountText": null,
-      "summary": "Submission window: Feb 19 - 21, 2027. 1 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
-      "verdict": "excluded",
-      "score": 2,
-      "fired": [
-        {
-          "id": "needs-travel",
-          "effect": "exclude",
-          "weight": 0,
-          "reason": "This one needs you on site, and you said you cannot travel."
-        },
-        {
-          "id": "favorite-theme",
-          "effect": "boost",
-          "weight": 2,
-          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
         }
       ]
     },
@@ -5915,7 +5837,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 13, 2027. 1 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -5954,7 +5876,7 @@
       "prize": "$25 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 20, 2027. 1 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 3,
       "fired": [
@@ -5985,6 +5907,84 @@
       ]
     },
     {
+      "id": "devpost:32460",
+      "source": "devpost",
+      "title": "UBC UX Hub: UXathon 2027",
+      "url": "https://uxathon-2027.devpost.com/",
+      "org": "UBC UX Hub",
+      "tags": [
+        "Beginner Friendly",
+        "Low/No Code",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize < $10k",
+        "Invite only"
+      ],
+      "region": "Irving K. Barber Library",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "$CAD 844 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Jan 09 - 10, 2027. 0 registered. Invite only: UXathon Participants",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
+      "verdict": "excluded",
+      "score": 0,
+      "fired": [
+        {
+          "id": "invite-only",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "Invite-only event; you need to be on the list."
+        },
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:27882",
+      "source": "devpost",
+      "title": "HackEMinds 2027",
+      "url": "https://hackeminds2027.devpost.com/",
+      "org": "MakEMinds",
+      "tags": [
+        "Beginner Friendly",
+        "DevOps",
+        "Machine Learning/AI",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "No cash prize"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": null,
+      "amountText": null,
+      "summary": "Submission window: Jan 23 - 24, 2027. 0 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
+      "verdict": "recommend",
+      "score": 3,
+      "fired": [
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        }
+      ]
+    },
+    {
       "id": "devpost:32219",
       "source": "devpost",
       "title": "Hack McWiCS 2027",
@@ -6005,7 +6005,7 @@
       "prize": "$CAD 800 in prizes",
       "amountText": null,
       "summary": "Submission window: Feb 06 - 07, 2027. 0 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -6037,7 +6037,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Feb 12 - 13, 2027. 0 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -6046,6 +6046,57 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32514",
+      "source": "devpost",
+      "title": " Mission AIRA A27",
+      "url": "https://mission-aira-a27.devpost.com/",
+      "org": "Aditya University",
+      "tags": [
+        "IoT",
+        "Gaming",
+        "Machine Learning/AI",
+        "In-person",
+        "Needs travel",
+        "Upcoming",
+        "Prize $50k+"
+      ],
+      "region": "ADITYA DEGREE COLLEGE KAKINADA ",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "₹ 300,000 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Feb 25 - 27, 2027. 0 registered.",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
+      "verdict": "excluded",
+      "score": 5,
+      "fired": [
+        {
+          "id": "needs-travel",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "This one needs you on site, and you said you cannot travel."
+        },
+        {
+          "id": "favorite-theme",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Tagged with your favorite theme (Machine Learning/AI)."
+        },
+        {
+          "id": "big-prize",
+          "effect": "boost",
+          "weight": 2,
+          "reason": "Prize pool of $50,000 or more."
+        },
+        {
+          "id": "keyword",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Title mentions \"AI\"."
         }
       ]
     },
@@ -6070,7 +6121,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 05 - 06, 2027. 0 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -6079,6 +6130,46 @@
           "effect": "exclude",
           "weight": 0,
           "reason": "This one needs you on site, and you said you cannot travel."
+        }
+      ]
+    },
+    {
+      "id": "devpost:32440",
+      "source": "devpost",
+      "title": "NERALVORA Global Innovation Challenge 2027",
+      "url": "https://neralvora-hacks-2027.devpost.com/",
+      "org": "NERALVORA",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good",
+        "Online",
+        "Remote-friendly",
+        "Upcoming",
+        "No cash prize",
+        "Invite only"
+      ],
+      "region": "Online",
+      "deadline": null,
+      "deadlineZone": "America/Los_Angeles",
+      "prize": "€0 in prizes",
+      "amountText": null,
+      "summary": "Submission window: Mar 06 - 12, 2027. 0 registered. Invite only: Registration paused · prior approval required",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
+      "verdict": "excluded",
+      "score": 1,
+      "fired": [
+        {
+          "id": "invite-only",
+          "effect": "exclude",
+          "weight": 0,
+          "reason": "Invite-only event; you need to be on the list."
+        },
+        {
+          "id": "online-bonus",
+          "effect": "boost",
+          "weight": 1,
+          "reason": "Matches where you can show up (Online)."
         }
       ]
     },
@@ -6104,7 +6195,7 @@
       "prize": "$CAD 0 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 08 - 12, 2027. 0 registered. Invite only: Sir Wilfrid Laurier C.I Students Only",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 2,
       "fired": [
@@ -6148,7 +6239,7 @@
       "prize": "$CAD 0 in prizes",
       "amountText": null,
       "summary": "Submission window: Mar 13 - 14, 2027. 0 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
@@ -6181,7 +6272,7 @@
       "prize": null,
       "amountText": null,
       "summary": "Submission window: Mar 20, 2027. 0 registered.",
-      "fetchedAt": "2026-12-31T03:46:31.681Z",
+      "fetchedAt": "2027-01-02T03:34:45.928Z",
       "verdict": "excluded",
       "score": 0,
       "fired": [
